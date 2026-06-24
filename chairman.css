@@ -1,0 +1,290 @@
+/* chief-advisor.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffffff, #fcfeff);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* =========================
+   TOP BANNER
+========================= */
+
+.advisor-banner{
+  background: linear-gradient(90deg, #041634, #254c88);
+  padding: 35px 0 40px;
+  position: relative;
+  margin-top: 100px;
+}
+
+.advisor-breadcrumb{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  font-size: 1rem;
+}
+
+.advisor-breadcrumb a{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.advisor-breadcrumb span{
+  color: #ffffff;
+  opacity: 0.8;
+}
+
+.advisor-breadcrumb .active{
+  font-weight: 600;
+}
+
+.advisor-title{
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.advisor-title i{
+  font-size: 38px;
+  color: #fff;
+}
+
+.advisor-title h1{
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.advisor-section{
+  padding: 80px 0;
+  position: relative;
+}
+
+/* Glow Effect */
+
+.advisor-section::before{
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: rgba(0, 255, 255, 0.08);
+  filter: blur(100px);
+  border-radius: 50%;
+  top: 120px;
+  left: -120px;
+}
+
+/* Card */
+
+.advisor-card{
+  background: linear-gradient(
+    135deg,
+    rgba(31, 58, 73, 0.95),
+    rgba(53, 84, 98, 0.95)
+  );
+
+  border-radius: 30px;
+  padding: 70px 60px;
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+
+  backdrop-filter: blur(10px);
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Image */
+
+.advisor-image-box{
+  border: 4px solid rgba(255,255,255,0.35);
+  border-radius: 18px;
+  overflow: hidden;
+  max-width: 470px;
+  margin: auto;
+}
+
+.advisor-image-box img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Content */
+
+.advisor-content h2{
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 18px;
+  font-family: Georgia, serif;
+  color: #ffffff;
+}
+
+.advisor-content h3{
+  color: #ffcb1f;
+  font-size: 2.125rem;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+/* .advisor-content p{
+  font-size: 1.125rem;
+  line-height: 2;
+  color: #f1f1f1;
+  margin-bottom: 22px;
+  text-align: justify;
+} */
+
+
+.advisor-content p{
+  font-size: 1.08rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 24px;
+  text-align: justify;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+/* Signature */
+
+.advisor-sign{
+  margin-top: 35px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.advisor-sign h4{
+  color: #ffcb1f;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.advisor-sign span{
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1399px){
+
+  .advisor-title h1{
+    font-size: 46px;
+  }
+
+  .advisor-content h2{
+    font-size: 42px;
+  }
+
+  .advisor-content h3{
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 991px){
+
+  .advisor-card{
+    padding: 45px 30px;
+  }
+
+  .advisor-title h1{
+    font-size: 38px;
+  }
+
+  .advisor-content{
+    text-align: center;
+  }
+
+  .advisor-content h2{
+    font-size: 34px;
+    margin-top: 10px;
+  }
+
+  .advisor-content h3{
+    font-size: 26px;
+  }
+
+  .advisor-content p{
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .advisor-sign h4{
+    font-size: 28px;
+  }
+
+  .advisor-sign span{
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 576px){
+
+  .advisor-banner{
+    padding: 25px 0 30px;
+  }
+
+  .advisor-title{
+    gap: 12px;
+  }
+
+  .advisor-title i{
+    font-size: 28px;
+  }
+
+  .advisor-title h1{
+    font-size: 28px;
+  }
+
+  .advisor-card{
+    border-radius: 20px;
+    padding: 30px 20px;
+  }
+
+  .advisor-content h2{
+    font-size: 28px;
+  }
+
+  .advisor-content h3{
+    font-size: 22px;
+  }
+
+  .advisor-content p{
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .advisor-sign h4{
+    font-size: 22px;
+  }
+
+  .advisor-sign span{
+    font-size: 18px;
+  }
+}

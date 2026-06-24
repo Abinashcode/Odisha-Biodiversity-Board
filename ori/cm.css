@@ -1,0 +1,276 @@
+
+
+.obb-cm-bar {
+  position: relative;
+  background: #0b7aaf;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  z-index: 10000;
+}
+
+.obb-cm-bar__container {
+  max-width: 1320px;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.obb-cm-bar__row {
+  align-items: end;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.obb-cm-bar__org-col,
+.obb-cm-bar__cm-col {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.obb-cm-bar__widget {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.obb-cm-bar__link {
+  display: inline-block;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.obb-cm-bar__link:focus-visible {
+  outline: 2px solid #4caf50;
+  outline-offset: 3px;
+}
+
+.obb-cm-bar__org-logo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 92px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.obb-cm-bar__cm-wrap {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  /*margin-bottom: -10px;*/
+}
+
+.obb-cm-bar__cm-logo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 88px;
+  object-fit: contain;
+  object-position: right center;
+}
+
+/* Keep main nav below branding instead of overlapping the top stack */
+.obb-cm-bar + .site-header {
+  position: relative;
+  top: auto;
+  left: auto;
+  margin-top: 0 !important;
+  padding: 0;
+  z-index: 9998;
+}
+
+/* Centered nav menu (logo hidden on index) */
+.obb-cm-bar + .site-header .nav-container {
+  justify-content: center !important;
+  position: relative;
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important;
+}
+
+.obb-cm-bar + .site-header .nav-links {
+  width: auto !important;
+  max-width: 92%;
+  flex: 0 1 auto !important;
+  margin: 0 auto !important;
+  padding: 0.35rem 0.5rem !important;
+  gap: 0.25rem !important;
+  justify-content: center !important;
+  align-items: stretch !important;
+  flex-wrap: nowrap !important;
+}
+
+.obb-cm-bar + .site-header .nav-links > .menu-item {
+  flex: 0 1 auto;
+  text-align: center;
+}
+
+.obb-cm-bar + .site-header .nav-links > .menu-item > a {
+  justify-content: center;
+  width: auto;
+  min-width: 0;
+  padding: 0.7rem 1rem !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.obb-cm-bar + .site-header .nav-links > .menu-item > a i {
+  font-size: 0.55em;
+  margin-left: 0.2rem;
+  opacity: 0.9;
+}
+
+.obb-cm-bar + .site-header .nav-links > .menu-item:hover > a,
+.obb-cm-bar + .site-header .nav-links > .menu-item.has-dropdown.active-parent > a {
+  background-color: #0b7aaf;
+  color: #ffffff;
+}
+
+/* Dropdown items — left aligned (not inherited from centered nav items) */
+.obb-cm-bar + .site-header .submenu {
+  text-align: left !important;
+}
+
+.obb-cm-bar + .site-header .submenu a {
+  text-align: left !important;
+  justify-content: flex-start;
+}
+
+@media screen and (max-width: 1200px) {
+  .obb-cm-bar + .site-header .nav-links {
+    max-width: 96%;
+  }
+
+  .obb-cm-bar + .site-header .nav-links > .menu-item > a {
+    font-size: 15px !important;
+    padding: 0.65rem 0.85rem !important;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .obb-cm-bar + .site-header .nav-links {
+    max-width: 98%;
+  }
+
+  .obb-cm-bar + .site-header .nav-links > .menu-item > a {
+    font-size: 14px !important;
+    padding: 0.6rem 0.7rem !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .obb-cm-bar__org-col,
+  .obb-cm-bar__cm-col {
+    text-align: center;
+  }
+
+  .obb-cm-bar__org-logo {
+    margin-left: auto;
+    margin-right: auto;
+    object-position: center;
+    max-height: 78px;
+  }
+
+  .obb-cm-bar__cm-wrap {
+    justify-content: center;
+    margin-top: 0.35rem;
+    margin-bottom:0 px !important;
+  }
+
+  .obb-cm-bar__cm-logo {
+    object-position: center;
+    max-height: 72px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .obb-cm-bar__container {
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+
+  .obb-cm-bar__org-logo {
+    max-height: 68px;
+  }
+
+  .obb-cm-bar__cm-logo {
+    max-height: 64px;
+  }
+}
+
+/* Vision & Mission — final overrides (beats about_style.css) */
+.vision-mission-section .vm-card {
+  background: #033770 !important;
+  background-color: #033770 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18) !important;
+}
+
+.vision-mission-section .vm-card::before {
+  display: none !important;
+  content: none !important;
+}
+
+.vision-mission-section .vm-icon {
+  background: #1a7fc4 !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+
+.vision-mission-section .vm-icon i {
+  color: #ffffff !important;
+}
+
+.vision-mission-section .vm-title,
+.vision-mission-section .vm-content,
+.vision-mission-section .vm-content p {
+  color: #ffffff !important;
+}
+
+@media screen and (max-width: 768px) {
+  .obb-cm-bar + .site-header .nav-container {
+    justify-content: center !important;
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  .obb-cm-bar + .site-header .nav-links {
+    max-width: 100%;
+    flex-wrap: wrap !important;
+    padding: 0 !important;
+  }
+
+  .obb-cm-bar + .site-header .nav-links > .menu-item {
+    flex: none;
+    width: 100%;
+    text-align: left;
+  }
+
+  .obb-cm-bar + .site-header .nav-links > .menu-item > a {
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.9rem 1.15rem !important;
+    font-weight: 600 !important;
+  }
+
+  .obb-cm-bar + .site-header .hamburger {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+
+  .obb-cm-bar + .site-header .nav-links > .menu-item > a {
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+}

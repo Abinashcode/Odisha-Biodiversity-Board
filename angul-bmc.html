@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People's Biodiversity Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="angul-bmc.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="bmc.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cm.css" />
+    <link rel="stylesheet" href="page-breadcrumb.css" />
+    <link rel="stylesheet" href="pbr.css">
+    <link rel="stylesheet" href="style_2.css">
+    <link rel="stylesheet" href="awareness-programmes.css" />
+</head>
+<body>
+
+
+
+<div class="top-accessibility-bar" style="min-height: 35px;">
+  <div style="color: rgb(255, 255, 255); padding-left: 20px; flex: 0 0 auto; white-space: nowrap; font-size: clamp(11px, 2vw, 14px);"> Monday, 18 May, 2026</div>
+  <div style="flex: 1; min-width: 0;" > <ul class="accessibility-menu">
+
+        <li><a href="#mainContent">   Skip to main content <i class="fa fa-angle-double-right"></i>      <i class=></i></a></li>
+
+        <li><a href="screen-reader.html"><i class="fa fa-volume-up"></i> Screen reader Access</a></li>
+
+        <li class="font-buttons">
+                        <a tabindex="5" href="javascript:void(0);" onclick="return fontSizer('small');" title="Smaller Size" class="small" id="smallFont">&nbsp;&nbsp;A-</a>
+                        <a tabindex="6" href="javascript:void(0);" onclick="return fontSizer('default');" title="Medium Size" id="mediumFont">&nbsp;&nbsp;A</a>
+                        <a tabindex="7" href="javascript:void(0);" onclick="return fontSizer('larger');" title="Bigger Size" class="large" id="largeFont">&nbsp;&nbsp;A+</a>
+                    </li>
+        </li>
+        <li class="theme-buttons" id="theme-style">
+                         <!-- <a href="javascript:void(0);" class="styleswitch theme4" onclick="return changeColor('1');" rel="styles">T</a> -->
+                         <a tabindex="8" href="#" class="styleswitch theme4" rel="styles">T</a>
+                         <a tabindex="9" href="javascript:void(0);" class="styleswitch theme1" onclick="return changeColor('2');" rel="styles1">T</a>
+                         <a tabindex="10" href="javascript:void(0);" class="styleswitch theme2" onclick="return changeColor('3');" rel="styles2">T</a>
+                         <a tabindex="11" href="javascript:void(0);" class="styleswitch theme3" onclick="return changeColor('4');" rel="styles3">T</a>
+        </li>
+        <li><a href="./ori/"><strong>ଓଡ଼ିଆ</strong></a></li>
+    </ul></div>
+</div>
+
+<!-- =============================     Nav Bar Section        ==============================  -->
+
+  
+    <section class="obb-cm-bar" id="obb_cm_header_middle" aria-label="Government branding">
+      <div class="obb-cm-bar__container container-fluid pt-0 pb-0">
+        <div class="row obb-cm-bar__row">
+          <div class="col-12 col-sm-8 col-md-9 obb-cm-bar__org-col">
+            <div class="obb-cm-bar__widget">
+              <a tabindex="13" class="obb-cm-bar__link" href="index.html">
+                <img class="obb-cm-bar__org-logo" src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board" />
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-sm-4 col-md-3 obb-cm-bar__cm-col">
+            <div class="obb-cm-bar__widget">
+              <div class="obb-cm-bar__cm-wrap">
+                <a tabindex="14" class="obb-cm-bar__link obb-cm-bar__link--cm" href="index.html">
+                  <img class="obb-cm-bar__cm-logo" src="assets/cm.png" alt="Hon'ble Chief Minister of Odisha" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        <a id="mainContent"></a>
+
+    </section>
+
+
+<header class="site-header m-0 p-0">
+  <nav>
+    <div class="nav-container">
+      <!-- <div class="logo">
+        <a href="index.html">
+          <img src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board">
+        </a>
+      </div> -->
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+
+
+      <ul class="nav-links">
+        <li class="menu-item active">
+          <a href="index.html">Home</a>
+        </li>
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">About<i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+             <a href="about.html">Biodiversity Of Odisha</a>
+              <!-- <a href="chairman.html">From the Chairperson</a> -->
+            <a href="organogram.html">Organogram</a>
+            <!-- <a href="board-member.html">Board Members</a> -->
+            <a href="staff-details.html">Officials and Staffs</a>
+          </div>
+        </li>
+         <li class="menu-item has-dropdown">
+          <a href="bmc.html">BMC </a>
+        </li>
+        <li class="menu-item">
+          <a href="pbr.html">PBR</a>
+        </li>
+        <li class="menu-item">
+          <a href="bhs.html">BHS</a>
+        </li>
+         <li class="menu-item">
+          <a href="abs-guidelines.html">ABS</a>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Research & Inventory <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+           <a href="ongoing-research.html">Ongoing Research Projects</a>
+            <a href="inventory-completed.html">Completed Research Projects</a>
+            <a href="baf.html">BAF</a>
+            <a href="brc.html">BRC</a>
+          </div>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Activities <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+            <a href="awareness-programmes.html">Awareness Programme</a>
+            <a href="capacity-building.html">Capacity Building</a>
+            <a href="training-workshop.html">Training Workshop</a>
+            <a href="idb.html">IDB</a>
+          </div>
+        </li>
+        <li class="menu-item">
+          <a href="publications-reports.html">Publications</a>
+        </li>
+           <li class="menu-item">
+          <a href="advertisement.html">Advertisements</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- End of Navigation Bar Section  -->
+
+
+
+  <!-- Table -->
+
+<div class="container">
+    <main class="page-shell">
+    <section class="table-panel">
+      <h1 class="bmc-table-heading">BMC</h1>
+       <div class="board-member-heading-underline"></div>
+
+      <div class="table-wrap" aria-label="People's Biodiversity Register table">
+        <table>
+          <thead>
+            <tr>
+              <th>District</th>
+              <th>Block</th>
+              <th>Biodiversity Management Committee (BMC)</th>
+              <th>BMC Members</th>
+              <th>Local Biodiversity Fund (LBF)</th>
+            </tr>
+          </thead>
+          <tbody id="bmc-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+</div>
+
+
+
+  <script>
+    const rows = `District	Block	BMC	BMC Members	LBF
+Angul	Angul	Aangarbandha	view	-
+Angul	Angul	Antulia	view	-
+Angul	Angul	Badakantakul	view	-
+Angul	Angul	Badakera	view	-
+Angul	Angul	Balanga	view	-
+Angul	Angul	Balasingha	view	-
+Angul	Angul	Baluakata	view	-
+Angul	Angul	Bantala	view	-
+Angul	Angul	Bargaunia	view	-
+Angul	Angul	Basala	view	-
+Angul	Angul	Bedasasan	view	-
+Angul	Angul	Chheliapada	view	-
+Angul	Angul	Dhokuta	view	-
+Angul	Angul	Gadatarash	view	-
+Angul	Angul	Inkarabandha	view	-
+Angul	Angul	Jagannathpur	view	-
+Angul	Angul	KangulaBentapur	view	-
+Angul	Angul	Khalari	view	-
+Angul	Angul	Khinda	view	-
+Angul	Angul	Kothabhuin	view	-
+Angul	Angul	Kumurisingha	view	-
+Angul	Angul	Manikjodi	view	-
+Angul	Angul	Matiasahi	view	-
+Angul	Angul	Nandapur	view	-
+Angul	Angul	Nuamouza	view	-
+Angul	Angul	Pokatunga	view	-
+Angul	Angul	Purunakote	view	-
+Angul	Angul	Rantalei	view	-
+Angul	Angul	Sankhapur	view	-
+Angul	Angul	Saradhapur	view	-
+Angul	Angul	Susuda	view	-
+Angul	Angul	Tainsi	view	-
+Angul	Angul	Talagarh	view	-
+Angul	Angul	Tikarpada	view	-
+Angul	Banarpal	Badahinsar	view	-
+Angul	Banarpal	Badakerjanga	view	-
+Angul	Banarpal	Balaramprasad	view	-
+Angul	Banarpal	Banarpal	view	-
+Angul	Banarpal	Bauligada	view	-
+Angul	Banarpal	Benagadia	view	-
+Angul	Banarpal	Bhogabareni	view	-
+Angul	Banarpal	Bonda	view	-
+Angul	Banarpal	Budhapanka	view	-
+Angul	Banarpal	Fulapada	view	-
+Angul	Banarpal	Garhasantri	view	-
+Angul	Banarpal	Giranga	view	-
+Angul	Banarpal	Gotamara	view	-
+Angul	Banarpal	Jamunali	view	-
+Angul	Banarpal	Jarada	view	-
+Angul	Banarpal	Jarasingha	view	-
+Angul	Banarpal	Kandasar	view	-
+Angul	Banarpal	Kanjara	view	-
+Angul	Banarpal	Karadagadia	view	-
+Angul	Banarpal	Kukudanga	view	-
+Angul	Banarpal	Kulad	view	-
+Angul	Banarpal	Kumanda	view	-
+Angul	Banarpal	Kurudol	view	-
+Angul	Banarpal	Mahidharpur	view	-
+Angul	Banarpal	Nunahata	view	-
+Angul	Banarpal	Ranigoda Jungle	view	-
+Angul	Banarpal	Sakosingha	view	-
+Angul	Banarpal	Sankarjanga	view	-
+Angul	Banarpal	Santarapur (Kha)	view	-
+Angul	Banarpal	Santrapur	view	-
+Angul	Banarpal	Talamulasasan	view	-
+Angul	Banarpal	Talmul	view	-
+Angul	Banarpal	Tubey	view	-
+Angul	Banarpal	Tulasipal	view	-
+Angul	Banarpal	Turanga	view	-
+Angul	Chhendipada	Ogi	view	-
+Angul	Chhendipada	Kanaloi	view	-
+Angul	Chhendipada	Katada	view	-
+Angul	Chhendipada	Kankarei	view	-
+Angul	Chhendipada	Kampasala	view	-
+Angul	Chhendipada	Kukurpeta	view	-
+Angul	Chhendipada	Kusakila	view	-
+Angul	Chhendipada	Korada	view	-
+Angul	Chhendipada	Kosala	view	-
+Angul	Chhendipada	Changudia	view	-
+Angul	Chhendipada	Chhendipada	view	-
+Angul	Chhendipada	Jarapada	view	-
+Angul	Chhendipada	JerangaDehuriSahi	view	-
+Angul	Chhendipada	Tangiri	view	-
+Angul	Chhendipada	Tukuda	view	-
+Angul	Chhendipada	TentuloiKodasahi	view	-
+Angul	Chhendipada	Durgapur	view	-
+Angul	Chhendipada	Natada	view	-
+Angul	Chhendipada	Nisa	view	-
+Angul	Chhendipada	Nuagaon	view	-
+Angul	Chhendipada	Paranga	view	-
+Angul	Chhendipada	Para	view	-
+Angul	Chhendipada	Patakamunda	view	-
+Angul	Chhendipada	Patrapada	view	-
+Angul	Chhendipada	Barapada	view	-
+Angul	Chhendipada	Barasahi	view	-
+Angul	Chhendipada	Basantapur	view	-
+Angul	Chhendipada	Bagedia	view	-
+Angul	Chhendipada	Bahalsahi	view	-
+Angul	Chhendipada	Balipata	view	-
+Angul	Chhendipada	Brahmanbil	view	-
+Angul	Chhendipada	Machhakuta	view	-
+Angul	Chhendipada	Raijharan	view	-
+Angul	Chhendipada	Similipal	view	-
+Angul	Kishorenagar	Ambapal	view	-
+Angul	Kishorenagar	Angapada	view	-
+Angul	Kishorenagar	Bamur	view	-
+Angul	Kishorenagar	Bileinali	view	-
+Angul	Kishorenagar	Dhadarpal	view	-
+Angul	Kishorenagar	Dhaurapali	view	-
+Angul	Kishorenagar	Ganboinda	view	-
+Angul	Kishorenagar	Handapa	view	-
+Angul	Kishorenagar	Himitira	view	-
+Angul	Kishorenagar	Jairat	view	-
+Angul	Kishorenagar	Jamunali	view	-
+Angul	Kishorenagar	Jharaberani	view	-
+Angul	Kishorenagar	Kadalimunda	view	-
+Angul	Kishorenagar	Kanteikulia	view	-
+Angul	Kishorenagar	Katranga	view	-
+Angul	Kishorenagar	Luhamunda	view	-
+Angul	Kishorenagar	Nakchi	view	-
+Angul	Kishorenagar	Nunukapasi	view	-
+Angul	Kishorenagar	Oskapali	view	-
+Angul	Kishorenagar	Raniakata	view	-
+Angul	Kishorenagar	Sanjamura	view	-
+Angul	Kishorenagar	Thelkonali	view	-
+Angul	Kishorenagar	Urukula	view	-
+Angul	Athmallik	Aida	view	-
+Angul	Athmallik	Ambasarmunda	view	-
+Angul	Athmallik	Basudevpur	view	-
+Angul	Athmallik	Jamudoli	view	-
+Angul	Athmallik	Kampala	view	LBF constituted
+Angul	Athmallik	Kandhapada	view	-
+Angul	Athmallik	Kantapada	view	-
+Angul	Athmallik	Kiakata	view	-
+Angul	Athmallik	Krutibaspur	view	-
+Angul	Athmallik	Kudagaon	view	LBF constituted
+Angul	Athmallik	Kurumtap	view	-
+Angul	Athmallik	Luhasingha	view	-
+Angul	Athmallik	Lunahandi	view	LBF constituted
+Angul	Athmallik	Madhapur	view	LBF constituted
+Angul	Athmallik	Maimura	view	-
+Angul	Athmallik	Nagaon	view	-
+Angul	Athmallik	Paikasahi	view	-
+Angul	Athmallik	Pedipathar	view	-
+Angul	Athmallik	Purunamanitri	view	-
+Angul	Athmallik	Sanahula	view	-
+Angul	Athmallik	Sapaghara	view	-
+Angul	Athmallik	Tapadhol	view	-
+Angul	Athmallik	Thakurgarh	view	-
+Angul	Athmallik	Tusar	view	-
+Angul	Pallahara	Allori	view	-
+Angul	Pallahara	Badasada	view	-
+Angul	Pallahara	Balipasi	view	-
+Angul	Pallahara	Bandhabhuin	view	-
+Angul	Pallahara	Baradiha	view	-
+Angul	Pallahara	Batisuan	view	-
+Angul	Pallahara	Chasagurujanga	view	-
+Angul	Pallahara	Dimiria	view	-
+Angul	Pallahara	Injidi	view	-
+Angul	Pallahara	Iswarnagar	view	-
+Angul	Pallahara	Jharbeda	view	-
+Angul	Pallahara	Karadapal	view	-
+Angul	Pallahara	Khamar	view	-
+Angul	Pallahara	Khemala	view	-
+Angul	Pallahara	Kunjam	view	-
+Angul	Pallahara	Munduribeda	view	-
+Angul	Pallahara	Nagira(Nagtra)	view	-
+Angul	Pallahara	Nampasi(Kamapasi)	view	-
+Angul	Pallahara	Nijigarh	view	-
+Angul	Pallahara	Pabitrapur	view	-
+Angul	Pallahara	Parachhat	view	-
+Angul	Pallahara	Pechamundi	view	-
+Angul	Pallahara	Rajadanga	view	-
+Angul	Pallahara	Rohila	view	-
+Angul	Pallahara	Saida	view	-
+Angul	Pallahara	Sankhamur	view	-
+Angul	Pallahara	Seegarh	view	-
+Angul	Talcher	Badajorada	view	-
+Angul	Talcher	Bantol	view	-
+Angul	Talcher	Brajanathpur	view	-
+Angul	Talcher	Danara	view	-
+Angul	Talcher	Dera	view	-
+Angul	Talcher	Dharampur	view	-
+Angul	Talcher	Ghantapada	view	-
+Angul	Talcher	Gobara	view	-
+Angul	Talcher	Gopalprasad	view	-
+Angul	Talcher	Gurujanga	view	-
+Angul	Talcher	Gurujanguli	view	-
+Angul	Talcher	Hensamul	view	-
+Angul	Talcher	Jagannathpur	view	-
+Angul	Talcher	Kalamachhuin	view	-
+Angul	Talcher	Kandhal	view	-
+Angul	Talcher	Kankili	view	-
+Angul	Talcher	Karnapur	view	-
+Angul	Talcher	Kumunda	view	-
+Angul	Talcher	Padmabatipur	view	-
+Angul	Talcher	Santhapada	view	-
+Angul	Talcher	Tentulei	view	-
+Angul	Kaniha	Arkil	view	-
+Angul	Kaniha	Badagunduri	view	-
+Angul	Kaniha	Badatribida	view	-
+Angul	Kaniha	Bajrakote	view	-
+Angul	Kaniha	Balipasi	view	-
+Angul	Kaniha	Bijigol	view	-
+Angul	Kaniha	Biru	view	-
+Angul	Kaniha	Burukuna	view	-
+Angul	Kaniha	Dalaka	view	-
+Angul	Kaniha	Deranga	view	-
+Angul	Kaniha	Gadasila	view	-
+Angul	Kaniha	Gandamala	view	-
+Angul	Kaniha	Hanumanpur	view	-
+Angul	Kaniha	Hariharpur	view	-
+Angul	Kaniha	Jarada	view	-
+Angul	Kaniha	Kakudia	view	-
+Angul	Kaniha	Kamarei	view	-
+Angul	Kaniha	Kaniha	view	-
+Angul	Kaniha	Karnapal	view	-
+Angul	Kaniha	Kulei	view	-
+Angul	Kaniha	Kuluma	view	-
+Angul	Kaniha	Parabil	view	-
+Angul	Kaniha	Rengali	view	-
+Angul	Kaniha	Samal	view	-
+Angul	Kaniha	Sanatribida	view	-
+Angul	Kaniha	Susuba	view	-
+Angul	Kaniha	Talapada	view	-`;
+
+    const [, ...dataRows] = rows.trim().split("\n");
+    const body = document.getElementById("bmc-table-body");
+
+    body.innerHTML = dataRows.map((row) => {
+      const [district, block, bmc, members, lbf] = row.split("\t");
+      const lbfCell = lbf === "LBF constituted"
+        ? `<span class="status-pill">${lbf}</span>`
+        : `<span class="empty-mark">-</span>`;
+
+      return `
+        <tr>
+          <td>${district}</td>
+          <td>${block}</td>
+          <td>${bmc}</td>
+          <td><a class="view-link" href="#" aria-label="View BMC members for ${bmc}">${members}</a></td>
+          <td>${lbfCell}</td>
+        </tr>
+      `;
+    }).join("");
+  </script>
+
+
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="container-fluid d-flex justify-content-center">
+      <div class="container row g-4 justify-content-between" >
+        
+        <!-- About Section -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <div class="footer-logo-section">
+              <img src="./assets/footer-logo.png" alt="Odisha Biodiversity Board" class="footer-logo">
+              <h3 class="footer-brand-name">Odisha Biodiversity Board</h3>
+            </div>
+            <p class="footer-description">
+              Odisha Biodiversity Board is a statutory body established in 2009 under the Biological Diversity Act 2002, 
+              controlled by the Forest, Environment & Climate Change Department, Government of Odisha. The primary objective 
+              is to implement provisions for biodiversity conservation and sustainable use.
+            </p>
+            <a href="about.html" class="read-more-link">> Read more</a>
+            <div class="social-media">
+              <a href="#" class="social-icon facebook" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon twitter" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon skype" aria-label="Skype">
+                <i class="fab fa-skype"></i>
+              </a>
+              <a href="#" class="social-icon youtube" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Important Links -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">QUICK LINKS</h4>
+            <ul class="footer-links">
+              <li><a href="https://forest.odisha.gov.in/">Forest, Environment and Climate Change Department, Govt. of Odisha</a></li>
+              <li><a href="https://www.cesorissa.org/">Centre for Environmental Studies</a></li>
+              <li><a href="http://envfor.nic.in/">Ministry of Environment, Forest & Climate Change, New Delhi</a></li>
+              <li><a href="http://www.nbaindia.org/">National Biodiversity Authority</a></li>
+              <li><a href="https://zsi.gov.in/App/index.aspx">Zoological Survey of India</a></li>
+               <li><a href="https://bsi.gov.in/">Botanical Survey of India</a></li>
+               <li><a href="https://www.cbd.int/">Convention on Biological Diversity</a></li>
+               <li><a href="https://www.unep.org/">United Nation's Environment Programme</a></li>
+               <li><a href="https://odishaforest.in/en/">Odisha State Forest Department</a></li>
+            </ul>
+          </div>
+        </div>
+
+       
+        <!-- Location Map -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">LOCATION MAP</h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14968.199366134748!2d85.803286!3d20.298204!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190902c0c9d60b%3A0x56c6d58425eade76!2sOdisha%20biodiversity%20board!5e0!3m2!1sen!2sin!4v1779078522878!5m2!1sen!2sin" 
+                width="100%"
+                height=""
+                style="border:0; border-radius: 8px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom Bar -->
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-content">
+      <p class="copyright">Copyright © 2026 Odisha Biodiversity. All Rights Reserved.</p>
+      <div class="footer-counter">Visiter Count: 30331</div>
+      <p class="developer">Design & Developed by : Hopetech 4 Solutions <i class="fas fa-arrow-up"></i></p>
+    </div>
+  </div>
+</footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./bmc.js"></script>
+    <script src="script.js"></script>
+    <!-- <script src="pbr.js"></script> -->
+    <script src="awareness-programmes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,345 @@
+/* Responsive fixes for selected inner pages only.
+   Linked only from bhs.html, abs-guidelines.html, ongoing-research.html,
+   and publications-reports.html to preserve the wider site design. */
+
+@media (max-width: 1365.98px) {
+  .page-breadcrumb-main,
+  .page-breadcrumb-wrap,
+  .board-member-page,
+  .container {
+    max-width: 100%;
+  }
+
+  .page-breadcrumb-main,
+  .page-breadcrumb-wrap {
+    overflow-x: clip;
+  }
+
+  .page-hero .page-hero-content,
+  .bhs-text-block,
+  .bhs-quick-points,
+  .rp-showcase-section,
+  .re-name-dg,
+  .book-card,
+  .second-row-box,
+  .pbr-style-40 {
+    min-width: 0;
+  }
+
+  .bhs-section-title,
+  .bhs-text-block p,
+  .bhs-quick-points li,
+  .rp-paper-title,
+  .rp-details-list li,
+  .book-title,
+  .book-list-area a,
+  .publication-list li a,
+  .pbr-style-41 a,
+  .notification-profile,
+  .bhs-profile-content {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .bhs-image-wrap,
+  .rp-project-photo,
+  .book-image,
+  .left-book-image {
+    max-width: 100%;
+  }
+
+  .bhs-image-wrap img,
+  .rp-project-photo img,
+  .book-image img,
+  .left-book-image img,
+  .pbr-style-37,
+  .bhs-profile-media img {
+    max-width: 100%;
+  }
+
+  .bhs-cta-link,
+  .rp-details-button,
+  .bhs-st-profile {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .left-book-image img {
+    width: min(450px, 100%);
+  }
+
+  .book-list-area {
+    min-width: 0;
+    gap: 12px 24px;
+  }
+
+  .abs-table-wrapper,
+  .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .abs-committee-table {
+    min-width: 720px;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .first-row {
+    gap: 20px;
+  }
+
+  .book-image img {
+    height: 230px;
+  }
+
+  .second-row-box {
+    gap: 22px;
+  }
+
+  .book-list-area {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1023.98px) {
+  .bhs-section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .bhs-image-stage {
+    width: 100%;
+  }
+
+  .rp-feature {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .rp-feature-right {
+    padding: 0;
+  }
+
+  .notification-card-wrap,
+  .notification-profile {
+    width: 100%;
+  }
+
+  .notification-card-wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .container,
+  .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .page-hero .page-hero-content {
+    padding: 1.25rem !important;
+  }
+
+  .bhs-section {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .bhs-text-block p,
+  .research-intro-text,
+  .pp,
+  .ppp,
+  .pbr-style-41 {
+    font-size: 0.98rem !important;
+    line-height: 1.7 !important;
+  }
+
+  .bhs-quick-points {
+    padding-left: 0;
+  }
+
+  .bhs-quick-points li {
+    align-items: flex-start;
+  }
+
+  .d-inline-flex.flex-nowrap {
+    flex-wrap: wrap !important;
+  }
+
+  .bhs-cta-link {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .rp-showcase-section,
+  .re-name-dg,
+  .pbr-style-40 {
+    padding: 1rem;
+  }
+
+  .rp-paper-title {
+    display: block;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .rp-details-list li {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .rp-pt-dr,
+  .rp-rs-st {
+    width: auto;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .rp-details-button,
+  .bhs-st-profile {
+    width: 100%;
+  }
+
+  .pbr-style-35.img-container {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .pbr-style-36 {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .notification-profile {
+    grid-template-columns: 92px minmax(0, 1fr);
+  }
+
+  .first-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .book-card {
+    padding: 9px;
+  }
+
+  .book-image img {
+    height: 220px;
+  }
+
+  .second-row-box {
+    flex-direction: column;
+  }
+
+  .left-book-image {
+    width: 100%;
+    text-align: center;
+  }
+
+  .left-book-image img {
+    height: auto;
+    max-height: 680px;
+  }
+
+  .book-list-area {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .publication-list li a {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .container,
+  .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .page-hero .page-hero-content {
+    padding: 1rem !important;
+  }
+
+  .site-page-breadcrumb ol,
+  .bhs-breadcrumb ol {
+    gap: 0.25rem;
+  }
+
+  .badge-custom {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .bhs-section-title,
+  .bm-title,
+  main h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .bhs-image-caption {
+    padding: 0.8rem 1rem;
+  }
+
+  .rp-project-photo img {
+    height: 200px;
+  }
+
+  .notification-card-wrap {
+    padding: 0.9rem;
+  }
+
+  .notification-profile {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .notification-profile .bhs-profile-media {
+    width: 112px;
+    margin: 0 auto;
+  }
+
+  .notification-profile .bhs-profile-content {
+    align-items: center;
+  }
+
+  .first-row {
+    grid-template-columns: 1fr;
+  }
+
+  .book-image img {
+    height: auto;
+    max-height: 280px;
+  }
+
+  .book-title i {
+    display: inline-block;
+    margin-top: 0.25rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .page-hero .page-hero-content {
+    padding: 0.85rem !important;
+  }
+
+  .bhs-text-block p,
+  .research-intro-text,
+  .pp,
+  .ppp,
+  .pbr-style-41 {
+    font-size: 0.94rem !important;
+  }
+
+  .rp-showcase-section,
+  .re-name-dg,
+  .second-row-box,
+  .pbr-style-40 {
+    padding: 0.85rem;
+  }
+}

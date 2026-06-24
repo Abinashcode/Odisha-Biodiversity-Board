@@ -1,0 +1,170 @@
+
+    .page-hero h1 { color: #fff; }
+
+    .research-title {
+      color: #00025f;
+      font-size: clamp(1.35rem, 4vw, 2.1rem);
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .ipc-table-wrap {
+      padding: 24px;
+    }
+
+    .ipc-table-scroll {
+      overflow-x: auto;
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table.board-members-table {
+      width: 100%;
+      min-width: 1100px;
+      border-collapse: separate;
+      border-spacing: 0 8px;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Table heading — match official inventory-completed screenshot */
+    table.board-members-table thead {
+      display: table-header-group;
+    }
+
+    table.board-members-table thead tr {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    table.board-members-table thead th {
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      vertical-align: middle;
+      white-space: nowrap;
+      font-weight: 700;
+      color: #fff;
+      text-align: left;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+    }
+
+    table.board-members-table thead th.text-center {
+      text-align: center;
+    }
+
+    table.board-members-table td {
+      padding: 14px;
+      border: 1px solid #dee2e6;
+      vertical-align: middle;
+    }
+
+    table.board-members-table tbody tr {
+      background: #fff;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    table.board-members-table tbody tr:hover {
+      background: #f5f9ff !important;
+    }
+
+    table.board-members-table tbody tr.ipc-row-first {
+      background: linear-gradient(135deg, #fff7e6, #fff);
+      border-left: 5px solid #f39c12;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    table.board-members-table tbody tr.ipc-row-first:hover {
+      background: #f5f9ff !important;
+      transform: scale(1.005);
+    }
+
+    .ipc-project-title {
+      font-weight: 400;
+      line-height: 1.5;
+      color: #222;
+    }
+
+    table.board-members-table tbody tr.ipc-row-first .ipc-project-title,
+    table.board-members-table tbody tr.ipc-row-first .ipc-pi-name {
+      font-weight: 700;
+    }
+
+    .ipc-pi-name {
+      font-weight: 400;
+      line-height: 1.4;
+      color: #333;
+    }
+
+    .ipc-pi-list {
+      line-height: 1.4;
+      color: #333;
+    }
+
+    .btn-view-report {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff !important;
+      border: 1px solid #1a3568;
+      text-decoration: none;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-view-report:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(30, 60, 114, 0.35);
+      color: #fff !important;
+    }
+
+    .btn-view-report.is-muted {
+      background: #e9ecef;
+      color: #6c757d !important;
+      border-color: #dee2e6;
+      cursor: default;
+      pointer-events: none;
+    }
+
+    .site-footer-mini {
+      background: linear-gradient(135deg, #0d3d5c, #00025f);
+      color: rgba(255, 255, 255, 0.9);
+      padding: 1.5rem 0;
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 991px) {
+      .hamburger { display: block; }
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-bottom: 1rem;
+      }
+      .nav-links.is-open { display: flex; }
+      .site-page-hero-wheel-clip { opacity: 0.5; }
+    }
+
+    @media (max-width: 767px) {
+      .ipc-table-wrap { padding: 12px; }
+      table.board-members-table { min-width: 720px; font-size: 0.9rem; }
+      table.board-members-table th,
+      table.board-members-table td { padding: 10px; }
+      .site-page-hero-wheel-clip { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .site-page-hero-wheel { animation: none; }
+    }

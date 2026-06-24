@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awareness Programmes - Activity Tracker - Odisha Biodiversity Board</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./style_2.css" />
+  <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="cm.css" />
+  <link rel="stylesheet" href="./awareness-programmes.css" />
+  <link rel="stylesheet" href="page-breadcrumb.css" />
+
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script type="module" src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"></script>
+</head>
+<body class="board-member-page-body">
+<div class="top-accessibility-bar" style="min-height: 35px;">
+  <div style="color: rgb(255, 255, 255); padding-left: 20px; flex: 0 0 auto; white-space: nowrap; font-size: clamp(11px, 2vw, 14px);"> Monday, 18 May, 2026</div>
+  <div style="flex: 1; min-width: 0;" > <ul class="accessibility-menu">
+
+        <li><a href="#mainContent">   Skip to main content <i class="fa fa-angle-double-right"></i>      <i class=></i></a></li>
+
+        <li><a href="screen-reader.html"><i class="fa fa-volume-up"></i> Screen reader Access</a></li>
+
+        <li class="font-buttons">
+                        <a tabindex="5" href="javascript:void(0);" onclick="return fontSizer('small');" title="Smaller Size" class="small" id="smallFont">&nbsp;&nbsp;A-</a>
+                        <a tabindex="6" href="javascript:void(0);" onclick="return fontSizer('default');" title="Medium Size" id="mediumFont">&nbsp;&nbsp;A</a>
+                        <a tabindex="7" href="javascript:void(0);" onclick="return fontSizer('larger');" title="Bigger Size" class="large" id="largeFont">&nbsp;&nbsp;A+</a>
+                    </li>
+        </li>
+        <li class="theme-buttons" id="theme-style">
+                         <!-- <a href="javascript:void(0);" class="styleswitch theme4" onclick="return changeColor('1');" rel="styles">T</a> -->
+                         <a tabindex="8" href="#" class="styleswitch theme4" rel="styles">T</a>
+                         <a tabindex="9" href="javascript:void(0);" class="styleswitch theme1" onclick="return changeColor('2');" rel="styles1">T</a>
+                         <a tabindex="10" href="javascript:void(0);" class="styleswitch theme2" onclick="return changeColor('3');" rel="styles2">T</a>
+                         <a tabindex="11" href="javascript:void(0);" class="styleswitch theme3" onclick="return changeColor('4');" rel="styles3">T</a>
+        </li>
+        <li><a href="./ori/"><strong>ଓଡ଼ିଆ</strong></a></li>
+    </ul></div>
+</div>
+
+<!-- =============================     Nav Bar Section        ==============================  -->
+
+  
+    <section class="obb-cm-bar" id="obb_cm_header_middle" aria-label="Government branding">
+      <div class="obb-cm-bar__container container-fluid pt-0 pb-0">
+        <div class="row obb-cm-bar__row">
+          <div class="col-12 col-sm-8 col-md-9 obb-cm-bar__org-col">
+            <div class="obb-cm-bar__widget">
+              <a tabindex="13" class="obb-cm-bar__link" href="index.html">
+                <img class="obb-cm-bar__org-logo" src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board" />
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-sm-4 col-md-3 obb-cm-bar__cm-col">
+            <div class="obb-cm-bar__widget">
+              <div class="obb-cm-bar__cm-wrap">
+                <a tabindex="14" class="obb-cm-bar__link obb-cm-bar__link--cm" href="index.html">
+                  <img class="obb-cm-bar__cm-logo" src="assets/cm.png" alt="Hon'ble Chief Minister of Odisha" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        <a id="mainContent"></a>
+
+    </section>
+
+
+<header class="site-header m-0 p-0">
+  <nav>
+    <div class="nav-container">
+      <!-- <div class="logo">
+        <a href="index.html">
+          <img src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board">
+        </a>
+      </div> -->
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+
+
+      <ul class="nav-links">
+        <li class="menu-item active">
+          <a href="index.html">Home</a>
+        </li>
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">About<i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+             <a href="about.html">Biodiversity Of Odisha</a>
+              <!-- <a href="chairman.html">From the Chairperson</a> -->
+            <a href="organogram.html">Organogram</a>
+            <!-- <a href="board-member.html">Board Members</a> -->
+            <a href="staff-details.html">Officials and Staffs</a>
+          </div>
+        </li>
+         <li class="menu-item has-dropdown">
+          <a href="bmc.html">BMC </a>
+        </li>
+        <li class="menu-item">
+          <a href="pbr.html">PBR</a>
+        </li>
+        <li class="menu-item">
+          <a href="bhs.html">BHS</a>
+        </li>
+         <li class="menu-item">
+          <a href="abs-guidelines.html">ABS</a>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Research & Inventory <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+           <a href="ongoing-research.html">Ongoing Research Projects</a>
+            <a href="inventory-completed.html">Completed Research Projects</a>
+            <a href="baf.html">BAF</a>
+            <a href="brc.html">BRC</a>
+          </div>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Activities <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+            <a href="awareness-programmes.html">Awareness Programme</a>
+            <a href="capacity-building.html">Capacity Building</a>
+            <a href="training-workshop.html">Training Workshop</a>
+            <a href="idb.html">IDB</a>
+          </div>
+        </li>
+        <li class="menu-item">
+          <a href="publications-reports.html">Publications</a>
+        </li>
+           <li class="menu-item">
+          <a href="advertisement.html">Advertisements</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- End of Navigation Bar Section  -->
+
+<!-- Main Body Content Starts Here -->
+
+  <main id="mainContent" class="page-breadcrumb-main" style="margin-left: 1%; margin-right: 1%;">
+  
+
+    <section class="page-hero awp-hero mb-4 awp-fade">
+      <div class="page-hero-content p-4 p-md-5 row align-items-center justify-content-between">
+
+        <div class="col-md-6 page-hero-left">
+          <nav class="awp-breadcrumb" aria-label="breadcrumb">
+            <ol>
+              <li><a href="./index.html">Home</a></li>
+              <li>OBB Activities</li>
+              <li aria-current="page">Awareness Programmes</li>
+            </ol>
+          </nav>
+          <!-- <span class="badge-custom">Activity Tracker</span> -->
+          <h1 class="h3 fw-bold mb-2">Awareness Programmes &amp; Capacity Building</h1>
+          <p class="mb-0 text-white-50">
+            <!-- A live tracker of all awareness, media outreach, capacity building and training initiatives undertaken by the Board. -->
+          </p>
+        </div>
+
+        <div class="col-md-6 text-right d-flex align-items-center justify-content-end" style="max-height: 8rem;">
+          <dotlottie-player
+            src="Tree in the wind.lottie"
+            background="transparent"
+            speed="1"
+            style="width:65%; height:80%"
+            loop
+            autoplay>
+          </dotlottie-player>
+
+        </div>
+      </div>
+    </section>
+
+
+<!-- Body content starts here -->
+
+    <!-- ========== STATS DASHBOARD ========== -->
+
+    
+<div class="container py-3 py-md-4">
+
+    <section class="awp-stats awp-fade" aria-label="Programme statistics">
+      <div class="awp-stat-card awp-stat-card--green">
+        <div class="awp-stat-icon"><i class="bi bi-mortarboard-fill"></i></div>
+        <div class="awp-stat-body">
+          <div class="awp-stat-num" data-counter="125">0</div>
+          <div class="awp-stat-label">Capacity Building Programmes</div>
+          <div class="awp-stat-sub">43 frontline staff + 82 BMC members</div>
+        </div>
+      </div>
+
+      <div class="awp-stat-card awp-stat-card--cyan">
+        <div class="awp-stat-icon"><i class="bi bi-megaphone-fill"></i></div>
+        <div class="awp-stat-body">
+          <div class="awp-stat-num" data-counter="10">0</div>
+          <div class="awp-stat-label">Activities Tracked</div>
+          <div class="awp-stat-sub">across 4 categories</div>
+        </div>
+      </div>
+
+      <div class="awp-stat-card awp-stat-card--purple">
+        <div class="awp-stat-icon"><i class="bi bi-broadcast"></i></div>
+        <div class="awp-stat-body">
+          <div class="awp-stat-num" data-counter="4">0</div>
+          <div class="awp-stat-label">Media Channels Used</div>
+          <div class="awp-stat-sub">Radio · TV · Print · Online</div>
+        </div>
+      </div>
+
+      <div class="awp-stat-card awp-stat-card--amber">
+        <div class="awp-stat-icon"><i class="bi bi-calendar-week-fill"></i></div>
+        <div class="awp-stat-body">
+          <div class="awp-stat-num" data-counter="8">0</div>
+          <div class="awp-stat-label">Years Active</div>
+          <div class="awp-stat-sub">2016 – 2024</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FILTER CHIPS ========== -->
+    <section class="awp-toolbar awp-fade" aria-label="Filter activities">
+      <!-- <div class="awp-filter-label"><i class="bi bi-funnel-fill"></i> Filter by category</div> -->
+      <div class="awp-chips" role="tablist">
+        <button class="awp-chip is-active" data-filter="all" type="button" role="tab" aria-selected="true">
+          All <span class="awp-chip-count">10</span>
+        </button>
+        <button class="awp-chip awp-chip--awareness" data-filter="awareness" type="button" role="tab">
+          <i class="bi bi-eye-fill"></i> Awareness <span class="awp-chip-count">3</span>
+        </button>
+        <button class="awp-chip awp-chip--media" data-filter="media" type="button" role="tab">
+          <i class="bi bi-broadcast"></i> Media <span class="awp-chip-count">4</span>
+        </button>
+        <button class="awp-chip awp-chip--capacity" data-filter="capacity" type="button" role="tab">
+          <i class="bi bi-mortarboard-fill"></i> Capacity Building <span class="awp-chip-count">2</span>
+        </button>
+        <button class="awp-chip awp-chip--training" data-filter="training" type="button" role="tab">
+          <i class="bi bi-people-fill"></i> Training <span class="awp-chip-count">1</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========== ACTIVITY TIMELINE ========== -->
+    <section class="awp-timeline awp-fade" aria-label="Activity timeline" style="padding-bottom: 15rem;">
+      <div class="awp-rail" aria-hidden="true">
+        <div class="awp-rail-fill"></div>
+      </div>
+
+      <!-- 1: Nature Walk -->
+      <article class="awp-item awp-item--right" data-category="awareness" data-awp-programme="nature-walk">
+        <div class="awp-item-inner">
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/gallery_1.jpg" alt="Nature Walk programme" loading="lazy" />
+        </div>
+        <div class="awp-node awp-node--awareness" aria-hidden="true">
+          <i class="bi bi-tree-fill"></i>
+        </div>
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--awareness">Awareness</span>
+            <span class="awp-year"><i class="bi bi-calendar-event"></i> 2016 – 2017</span>
+            <span class="awp-status awp-status--done"><i class="bi bi-check-circle-fill"></i> Completed</span>
+          </div>
+          <h3 class="awp-card-title">a. Nature Walk for Students</h3>
+          <p class="awp-card-desc">
+            To create awareness and enhance basic knowledge on biodiversity, the Board organized a
+            <strong>two-day Nature Walk programme</strong> for students of Gumammaha and Sugadabadi
+            High Schools (Raikia, Kandhamal) and the Kalinga Institute of Social Sciences,
+            Bhubaneswar.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-buildings"></i> 2 Schools + 1 Institute</span>
+            <span><i class="bi bi-geo-alt-fill"></i> Kandhamal · Bhubaneswar</span>
+            <span><i class="bi bi-clock-history"></i> 2 days</span>
+          </div>
+        </div>
+        </div>
+      </article>
+
+      <!-- 2: Bird Census -->
+      <article class="awp-item awp-item--left" data-category="awareness" data-awp-programme="waterbird-census">
+        <div class="awp-item-inner">
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--awareness">Awareness</span>
+            <span class="awp-year"><i class="bi bi-arrow-repeat"></i> Annual</span>
+            <span class="awp-status awp-status--ongoing"><i class="bi bi-broadcast-pin"></i> Ongoing</span>
+          </div>
+          <h3 class="awp-card-title">b. Asian Waterbird Census</h3>
+          <p class="awp-card-desc">
+            The Asian Waterbird Census — coordinated in India by
+            <strong>Wetlands International South Asia</strong> and
+            <strong>Bombay Natural History Society</strong> — engaged the BMCs of two districts to
+            estimate Asian waterbirds, fulfilling the mandate of the Biological Diversity Act 2002
+            as per the Aichi Target.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-geo-alt-fill"></i> Angul · Mayurbhanj</span>
+            <span><i class="bi bi-people-fill"></i> 2 BMCs engaged</span>
+            <span><i class="bi bi-bookmark-star-fill"></i> Aichi Target</span>
+          </div>
+        </div>
+        <div class="awp-node awp-node--awareness" aria-hidden="true">
+          <i class="bi bi-binoculars-fill"></i>
+        </div>
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/slide/banner1.jpeg" alt="Asian Waterbird Census" loading="lazy" />
+        </div>
+        </div>
+      </article>
+
+      <!-- 3: Radio Phase 1 -->
+      <article class="awp-item awp-item--right" data-category="media" data-awp-programme="radio-phase-1">
+        <div class="awp-item-inner">
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/obb-building.jpg" alt="Radio programmes at AIR Cuttack" loading="lazy" />
+        </div>
+        <div class="awp-node awp-node--media" aria-hidden="true">
+          <i class="bi bi-broadcast"></i>
+        </div>
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--media">Media</span>
+            <span class="awp-year"><i class="bi bi-soundwave"></i> Phase 1</span>
+            <span class="awp-status awp-status--done"><i class="bi bi-check-circle-fill"></i> Completed</span>
+          </div>
+          <h3 class="awp-card-title">c. Radio Programmes — All India Radio, Cuttack</h3>
+          <p class="awp-card-desc">
+            <strong>All India Radio, Cuttack</strong> broadcast four programmes on key aspects of
+            the Biological Diversity Act, 2002, featuring speakers
+            <em>Dr. Prasad Kumar Dash, Dr. Satyaranjan Behera</em> and
+            <em>Dr. Subash Chandra Sahu</em>. Mr. Prasanna Kumar Behera (NEWS, Angul) covered the
+            legal provisions of the Act.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-mic-fill"></i> 4 Programmes</span>
+            <span><i class="bi bi-person-fill"></i> 4 Speakers</span>
+            <span><i class="bi bi-broadcast-pin"></i> AIR Cuttack</span>
+          </div>
+        </div>
+        </div>
+      </article>
+
+      <!-- 4: Radio Phase 2 -->
+      <article class="awp-item awp-item--left" data-category="media" data-awp-programme="radio-phase-2">
+        <div class="awp-item-inner">
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--media">Media</span>
+            <span class="awp-year"><i class="bi bi-calendar-event"></i> 2018 – 2019</span>
+            <span class="awp-status awp-status--done"><i class="bi bi-check-circle-fill"></i> Completed</span>
+          </div>
+          <h3 class="awp-card-title">c. Radio Programmes — Phase 2</h3>
+          <p class="awp-card-desc">
+            Four further programmes focused on
+            <strong>estuaries, agro-biodiversity and the role of BMCs</strong>, with contributions
+            from <em>Dr. S. Behera, Dr. S. Nayak, Dr. P.K. Dash</em> and
+            <em>Mr. Prasanna Behera</em> (NEWS, Angul).
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-mic-fill"></i> 4 Programmes</span>
+            <span><i class="bi bi-water"></i> Estuaries</span>
+            <span><i class="bi bi-tree-fill"></i> Agro-biodiversity</span>
+            <span><i class="bi bi-people-fill"></i> BMC role</span>
+          </div>
+        </div>
+        <div class="awp-node awp-node--media" aria-hidden="true">
+          <i class="bi bi-soundwave"></i>
+        </div>
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/gallery_2.jpg" alt="Radio programmes phase 2" loading="lazy" />
+        </div>
+        </div>
+      </article>
+
+      <!-- 5: Television Pallishree -->
+      <article class="awp-item awp-item--right" data-category="media" data-awp-programme="tv-pallishree">
+        <div class="awp-item-inner">
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/slide/extra/banner2.jpeg" alt="Pallishree television programme" loading="lazy" />
+        </div>
+        <div class="awp-node awp-node--media" aria-hidden="true">
+          <i class="bi bi-tv-fill"></i>
+        </div>
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--media">Media</span>
+            <span class="awp-year"><i class="bi bi-calendar-event"></i> 2018</span>
+            <span class="awp-status awp-status--done"><i class="bi bi-check-circle-fill"></i> Completed</span>
+          </div>
+          <h3 class="awp-card-title">d. Television — "Pallishree" on Doordarshan</h3>
+          <p class="awp-card-desc">
+            Scientists of the Board participated in the popular agriculture-based programme
+            <strong>"Pallishree"</strong> telecast by <em>Doordarshan, Bhubaneswar</em> in 2018,
+            discussing agricultural diversity and its importance in the food production system.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-tv"></i> Doordarshan, Bhubaneswar</span>
+            <span><i class="bi bi-flower2"></i> Agricultural diversity</span>
+          </div>
+        </div>
+        </div>
+      </article>
+
+      <!-- 6: Print & Electronic -->
+      <article class="awp-item awp-item--left" data-category="media" data-awp-programme="print-media">
+        <div class="awp-item-inner">
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--media">Media</span>
+            <span class="awp-year"><i class="bi bi-calendar-range"></i> 2016 – 2020</span>
+            <span class="awp-status awp-status--done"><i class="bi bi-check-circle-fill"></i> Completed</span>
+          </div>
+          <h3 class="awp-card-title">e. Print &amp; Electronic Media Coverage</h3>
+          <p class="awp-card-desc">
+            Articles by Scientists and Members of the Board on biodiversity, wildlife protection,
+            and the Biological Diversity Act 2002 were published across local newspapers. All Board
+            events organised during 2016–2020 received both print and electronic media coverage.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-file-earmark-text-fill"></i> Local newspapers</span>
+            <span><i class="bi bi-tv-fill"></i> Electronic media</span>
+            <span><i class="bi bi-calendar4-range"></i> 5 years coverage</span>
+          </div>
+        </div>
+        <div class="awp-node awp-node--media" aria-hidden="true">
+          <i class="bi bi-newspaper"></i>
+        </div>
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/gallery_1.jpg" alt="Print and electronic media coverage" loading="lazy" />
+        </div>
+        </div>
+      </article>
+
+      <!-- 7: Capsule Course -->
+      <article class="awp-item awp-item--right" data-category="awareness" data-awp-programme="capsule-course">
+        <div class="awp-item-inner">
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/gallery_3.jpg" alt="Capsule course on biodiversity conservation" loading="lazy" />
+        </div>
+        <div class="awp-node awp-node--awareness" aria-hidden="true">
+          <i class="bi bi-mortarboard-fill"></i>
+        </div>
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--awareness">Awareness</span>
+            <span class="awp-year"><i class="bi bi-calendar-check-fill"></i> 6 – 7 Feb 2018</span>
+            <span class="awp-status awp-status--done"><i class="bi bi-check-circle-fill"></i> Completed</span>
+          </div>
+          <h3 class="awp-card-title">f. Capsule Course on Biodiversity Conservation</h3>
+          <p class="awp-card-desc">
+            A two-day <strong>Capsule Course on Biodiversity Conservation</strong> for postgraduate
+            students focused on field-inventory methods for the identification, documentation and
+            conservation of plants, animals and microbes. Scientists demonstrated specialised
+            on-field tools and techniques for sample collection and microbial diversity studies.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-mortarboard"></i> PG Students</span>
+            <span><i class="bi bi-clock-history"></i> 2 days</span>
+            <span><i class="bi bi-tools"></i> Field training</span>
+          </div>
+        </div>
+        </div>
+      </article>
+
+      <!-- 8: Frontline Capacity Building -->
+      <article class="awp-item awp-item--left" data-category="capacity" data-awp-programme="capacity-forest">
+        <div class="awp-item-inner">
+        <div class="awp-card awp-card--featured">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--capacity">Capacity Building</span>
+            <span class="awp-year"><i class="bi bi-calendar-range"></i> Till 2023 – 24</span>
+            <span class="awp-status awp-status--ongoing"><i class="bi bi-broadcast-pin"></i> Ongoing</span>
+          </div>
+          <h3 class="awp-card-title">a. Frontline Staff of Forest Department</h3>
+          <p class="awp-card-desc">
+            The Board has been conducting capacity-building programmes for all stakeholders to
+            strengthen the implementation of the Biological Diversity Act 2002. A
+            <strong>dedicated training module</strong> covers identification and classification of
+            both lower and higher floral and faunal groups.
+          </p>
+          <div class="awp-card-progress">
+            <div class="awp-progress-row">
+              <span>Programmes Conducted</span>
+              <strong><span data-counter="43">0</span> / 50 target</strong>
+            </div>
+            <div class="awp-progress-bar"><div class="awp-progress-fill" data-progress="86"></div></div>
+          </div>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-mortarboard-fill"></i> 43 Programmes</span>
+            <span><i class="bi bi-people-fill"></i> Forest Dept. Frontline</span>
+            <span><i class="bi bi-book-half"></i> Training module developed</span>
+          </div>
+        </div>
+        <div class="awp-node awp-node--capacity" aria-hidden="true">
+          <i class="bi bi-shield-fill-check"></i>
+        </div>
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/gallery_1.jpg" alt="Forest department capacity building" loading="lazy" />
+        </div>
+        </div>
+      </article>
+
+      <!-- 9: BMC Capacity Building -->
+      <article class="awp-item awp-item--right" data-category="capacity" data-awp-programme="capacity-bmc">
+        <div class="awp-item-inner">
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/bmc-obb.png" alt="BMC capacity building programmes" loading="lazy" />
+        </div>
+        <div class="awp-node awp-node--capacity" aria-hidden="true">
+          <i class="bi bi-people-fill"></i>
+        </div>
+        <div class="awp-card awp-card--featured">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--capacity">Capacity Building</span>
+            <span class="awp-year"><i class="bi bi-arrow-repeat"></i> Continuous</span>
+            <span class="awp-status awp-status--ongoing"><i class="bi bi-broadcast-pin"></i> Ongoing</span>
+          </div>
+          <h3 class="awp-card-title">b. Members of Biodiversity Management Committees</h3>
+          <p class="awp-card-desc">
+            BMCs are the grassroots-level statutory bodies under the three-tier system of the
+            Biological Diversity Act. The Board has conducted
+            <strong>82 capacity-building programmes</strong> for BMC members and developed a
+            dedicated training module for these sessions.
+          </p>
+          <div class="awp-card-progress">
+            <div class="awp-progress-row">
+              <span>Programmes Conducted</span>
+              <strong><span data-counter="82">0</span> / 100 target</strong>
+            </div>
+            <div class="awp-progress-bar"><div class="awp-progress-fill" data-progress="82"></div></div>
+          </div>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-mortarboard-fill"></i> 82 Programmes</span>
+            <span><i class="bi bi-diagram-3-fill"></i> Grassroots BMCs</span>
+            <span><i class="bi bi-book-half"></i> Module developed</span>
+          </div>
+        </div>
+        </div>
+      </article>
+
+      <!-- 10: Eco-guides Training -->
+      <article class="awp-item awp-item--left" data-category="training" data-awp-programme="eco-guides">
+        <div class="awp-item-inner">
+        <div class="awp-card">
+          <div class="awp-card-meta">
+            <span class="awp-tag awp-tag--training">Training</span>
+            <span class="awp-year"><i class="bi bi-arrow-repeat"></i> Ongoing</span>
+            <span class="awp-status awp-status--ongoing"><i class="bi bi-broadcast-pin"></i> Active</span>
+          </div>
+          <h3 class="awp-card-title">Training for Eco-guides &amp; Naturalists</h3>
+          <p class="awp-card-desc">
+            The Board has been entrusted with building knowledge of <strong>Eco-guides and
+            Naturalists</strong> so they can disseminate biodiversity knowledge effectively.
+            Training programmes are conducted at <em>ecotourism sites</em> across Odisha.
+          </p>
+          <div class="awp-card-stats">
+            <span><i class="bi bi-tree-fill"></i> Ecotourism sites</span>
+            <span><i class="bi bi-people-fill"></i> Eco-guides &amp; Naturalists</span>
+            <span><i class="bi bi-file-earmark-pdf-fill"></i> Module: PDF</span>
+          </div>
+        </div>
+        <div class="awp-node awp-node--training" aria-hidden="true">
+          <i class="bi bi-compass-fill"></i>
+        </div>
+        <div class="awp-media">
+          <span class="awp-nature-fx" aria-hidden="true">
+            <span class="awp-leaf awp-leaf--1"></span>
+            <span class="awp-leaf awp-leaf--2"></span>
+            <span class="awp-leaf awp-leaf--3"></span>
+            <span class="awp-firefly"></span>
+            <span class="awp-firefly awp-firefly--2"></span>
+            <span class="awp-firefly awp-firefly--3"></span>
+          </span>
+          <img src="./assets/slide/Satkosia Gorge Ramsar Site.jpeg" alt="Eco-guides and naturalists training" loading="lazy" />
+        </div>
+        </div>
+      </article>
+
+
+      <!-- Empty state (shown when filter has no matches) -->
+      <div class="awp-empty" hidden>
+        <i class="bi bi-inbox"></i>
+        <p>No activities in this category.</p>
+      </div>
+    </section>
+
+  </div>
+
+  </main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="container-fluid d-flex justify-content-center">
+      <div class="container row g-4 justify-content-between" >
+        
+        <!-- About Section -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <div class="footer-logo-section">
+              <img src="./assets/footer-logo.png" alt="Odisha Biodiversity Board" class="footer-logo">
+              <h3 class="footer-brand-name">Odisha Biodiversity Board</h3>
+            </div>
+            <p class="footer-description">
+              Odisha Biodiversity Board is a statutory body established in 2009 under the Biological Diversity Act 2002, 
+              controlled by the Forest, Environment & Climate Change Department, Government of Odisha. The primary objective 
+              is to implement provisions for biodiversity conservation and sustainable use.
+            </p>
+            <a href="about.html" class="read-more-link">> Read more</a>
+            <div class="social-media">
+              <a href="#" class="social-icon facebook" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon twitter" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon skype" aria-label="Skype">
+                <i class="fab fa-skype"></i>
+              </a>
+              <a href="#" class="social-icon youtube" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Important Links -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">QUICK LINKS</h4>
+            <ul class="footer-links">
+              <li><a href="https://forest.odisha.gov.in/">Forest, Environment and Climate Change Department, Govt. of Odisha</a></li>
+              <li><a href="https://www.cesorissa.org/">Centre for Environmental Studies</a></li>
+              <li><a href="http://envfor.nic.in/">Ministry of Environment, Forest & Climate Change, New Delhi</a></li>
+              <li><a href="http://www.nbaindia.org/">National Biodiversity Authority</a></li>
+              <li><a href="https://zsi.gov.in/App/index.aspx">Zoological Survey of India</a></li>
+               <li><a href="https://bsi.gov.in/">Botanical Survey of India</a></li>
+               <li><a href="https://www.cbd.int/">Convention on Biological Diversity</a></li>
+               <li><a href="https://www.unep.org/">United Nation's Environment Programme</a></li>
+               <li><a href="https://odishaforest.in/en/">Odisha State Forest Department</a></li>
+            </ul>
+          </div>
+        </div>
+
+       
+        <!-- Location Map -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">LOCATION MAP</h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14968.199366134748!2d85.803286!3d20.298204!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190902c0c9d60b%3A0x56c6d58425eade76!2sOdisha%20biodiversity%20board!5e0!3m2!1sen!2sin!4v1779078522878!5m2!1sen!2sin" 
+                width="100%"
+                height=""
+                style="border:0; border-radius: 8px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom Bar -->
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-content">
+      <p class="copyright">Copyright © 2026 Odisha Biodiversity. All Rights Reserved.</p>
+      <div class="footer-counter">Visiter Count: 30331</div>
+      <p class="developer">Design & Developed by : Hopetech 4 Solutions <i class="fas fa-arrow-up"></i></p>
+    </div>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./script.js"></script>
+  <script src="./awareness-programmes.js"></script>
+</body>
+</html>

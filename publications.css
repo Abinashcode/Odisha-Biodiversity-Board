@@ -1,0 +1,277 @@
+   body{
+      background:#a2c1cb52;
+      font-family:Arial, sans-serif;
+    }
+
+    /* BOOK ROW */
+    .first-row{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:25px;
+    }
+
+    /* BOOK CARD */
+    .book-card{
+      background:#f5f7fa;
+      border-radius:14px;
+      border-left:4px solid #0b7aaf;
+      padding:10px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+      transition:0.3s ease;
+      height:100%;
+    }
+    
+
+    .book-card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* IMAGE */
+    .book-image{
+      display:flex;
+      justify-content:center;
+      margin-bottom:15px;
+    }
+
+    .book-image img{
+      width:100%;
+      max-width:220px;
+      height:250px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    /* TITLE */
+    .book-title{
+      text-decoration:none;
+      color:#222;
+      font-size:15px;
+      font-weight:600;
+      line-height:1.5;
+      text-align:center;
+      display:block;
+    }
+
+    .book-title i{
+      color:red;
+      font-size:28px;
+      margin-left:5px;
+      vertical-align:middle;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:1200px){
+      .first-row{
+        grid-template-columns:repeat(4,1fr);
+      }
+    }
+
+    @media(max-width:992px){
+      .first-row{
+        grid-template-columns:repeat(3,1fr);
+      }
+    }
+
+    @media(max-width:768px){
+      .first-row{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:576px){
+      .first-row{
+        grid-template-columns:repeat(1,1fr);
+      }
+    }
+
+
+
+
+    .second-row-box{
+    background:#f5f7fa;
+    padding:20px;
+    border-radius:14px;
+    border-left:4px solid #0b7aaf;
+
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* LEFT IMAGE */
+
+.left-book-image img{
+    width:450px;
+    height:750px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* RIGHT SIDE */
+
+.book-list-area{
+    flex:1;
+
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:12px 40px;
+}
+
+/* BOOK LINKS */
+
+.book-list-area a{
+    text-decoration:none;
+    color:#222;
+    font-size:15px;
+    font-weight:600;
+
+    padding:8px 12px;
+    background:white;
+    border-radius:8px;
+
+    transition:0.3s ease;
+}
+
+.book-list-area a:hover{
+    background:#1bacb9;
+    color:white;
+    transform:translateX(5px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .second-row-box{
+        flex-direction:column;
+    }
+
+    .left-book-image{
+        text-align:center;
+        width:100%;
+    }
+
+    .book-list-area{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+
+
+/* MAIN BOX HOVER */
+
+.second-row-box{
+    transition:0.4s ease;
+}
+
+.second-row-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE HOVER */
+
+.left-book-image{
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.left-book-image img{
+    transition:0.4s ease;
+}
+
+.left-book-image img:hover{
+    transform:scale(1.05);
+}
+
+/* BOOK LINK HOVER */
+
+.book-list-area a{
+    transition:0.3s ease;
+    position:relative;
+}
+
+.book-list-area a:hover{
+    background:#1bacb9;
+    color:white;
+    transform:translateX(8px);
+    box-shadow:0 4px 10px rgba(27,172,185,0.3);
+}
+
+/* OPTIONAL GLOW EFFECT */
+
+.book-list-area a::before{
+    content:'';
+    position:absolute;
+    left:0;
+    top:0;
+    width:0%;
+    height:100%;
+    background:rgba(255,255,255,0.15);
+    transition:0.4s ease;
+    border-radius:8px;
+}
+
+.book-list-area a:hover::before{
+    width:100%;
+}
+
+.publication-list li a{
+  text-decoration:none;
+  gap:15px;
+  font: size 1.11rem;;
+  color:#222;
+  display:flex;
+}
+
+
+.scintific-publication{
+  background:#f5f7fa;
+  border-radius:14px;
+  border-left:2px solid #0b7aaf;
+  padding:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  transition:0.3s ease;
+  margin-bottom:15px;
+}
+
+.pbr-style-40 {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    background: #fafafa;
+    margin-bottom: 30px;
+}
+
+.pbr-style-41 {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pbr-style-41 a{
+
+color:#2e7d58;
+text-decoration:none;
+
+}
+
+
+
+.pbr-style-42 {
+    margin-bottom: 10px;
+}
+
+.p-st-p{
+    font-size: 0.90rem;
+    color: #333;
+    line-height: 1.6;
+    gap: 10px;
+    display: flex;
+}

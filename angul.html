@@ -1,0 +1,806 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BMC PBR Status Table</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  />
+
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="cm.css" />
+
+    <style>
+      .angul-main {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #eef6ff, #f8fbfd);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        padding: 3.5rem 1rem 1rem;
+      }
+
+      .angul-card {
+        max-width: 1180px;
+        margin: 0.5rem auto 1rem;
+        background: #ffffff;
+        border-radius: 24px;
+        box-shadow: 0 24px 54px rgba(30, 144, 255, 0.12);
+        padding: 2rem;
+      }
+
+      .angul-header {
+        margin-bottom: 1.5rem;
+      }
+
+      .angul-title {
+        font-size: clamp(1.8rem, 2.4vw, 2.4rem);
+        font-weight: 800;
+        color: #183153;
+        margin: 0 0 0.8rem;
+        line-height: 1.08;
+      }
+
+      .angul-divider {
+        width: 72px;
+        height: 4px;
+        border-radius: 999px;
+        /* background: linear-gradient(135deg, #16bacf 0%, #0b7cba 100%); */
+        margin-bottom: 1.5rem;
+      }
+
+      .angul-table-section {
+        border-radius: 20px;
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+        overflow: hidden;
+      }
+
+      .angul-table-wrapper {
+        overflow-x: auto;
+      }
+
+      .angul-table {
+        width: 100%;
+        min-width: 960px;
+        border-collapse: separate;
+        border-spacing: 0;
+      }
+
+      .angul-table th,
+      .angul-table td {
+        padding: 1rem 1rem;
+        vertical-align: middle;
+        border-right: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .angul-table th {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: #ffffff;
+        font-weight: 700;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+        white-space: nowrap;
+        position: sticky;
+        top: 0;
+        z-index: 2;
+      }
+
+      .angul-table td {
+        border-bottom: 1px solid #e7f4fb;
+        color: #223449;
+      }
+
+      .angul-table th:last-child,
+      .angul-table td:last-child {
+        border-right: 0;
+      }
+
+      .angul-table tbody tr:nth-child(even) {
+        background: #fbfdff;
+      }
+
+      .angul-table tbody tr:hover {
+        background: rgba(22, 188, 212, 0.08);
+      }
+
+      .angul-table td a {
+        color: #0b63a7;
+        text-decoration: none;
+      }
+
+      .angul-table td a:hover {
+        text-decoration: underline;
+      }
+
+      .map-container iframe {
+        width: 100%;
+        min-height: 240px;
+        border-radius: 14px;
+      }
+
+      @media (max-width: 991.98px) {
+        .angul-card {
+          margin-top: 4.5rem;
+          padding: 1.6rem;
+        }
+
+        .angul-table th,
+        .angul-table td {
+          padding: 0.9rem 0.9rem;
+        }
+      }
+
+      @media (max-width: 575.98px) {
+        .angul-main {
+          padding: 2rem 0.75rem 1rem;
+        }
+
+        .angul-card {
+          margin-top: 3.5rem;
+          padding: 1.3rem;
+        }
+
+        .angul-title {
+          font-size: 1.6rem;
+        }
+
+        .angul-table {
+          min-width: 720px;
+        }
+      }
+    </style>
+
+</head>
+
+    <!-- Header Navigation Bar -->
+    <!-- Small Header Section -->
+<body>
+
+<div class="top-accessibility-bar" style="min-height: 35px;">
+  <div style="color: rgb(255, 255, 255); padding-left: 20px; flex: 0 0 auto; white-space: nowrap; font-size: clamp(11px, 2vw, 14px);"> Monday, 18 May, 2026</div>
+  <div style="flex: 1; min-width: 0;" > <ul class="accessibility-menu">
+
+        <li><a href="#mainContent">   Skip to main content <i class="fa fa-angle-double-right"></i>      <i class=></i></a></li>
+
+        <li><a href="screen-reader.html"><i class="fa fa-volume-up"></i> Screen reader Access</a></li>
+
+        <li class="font-buttons">
+                        <a tabindex="5" href="javascript:void(0);" onclick="return fontSizer('small');" title="Smaller Size" class="small" id="smallFont">&nbsp;&nbsp;A-</a>
+                        <a tabindex="6" href="javascript:void(0);" onclick="return fontSizer('default');" title="Medium Size" id="mediumFont">&nbsp;&nbsp;A</a>
+                        <a tabindex="7" href="javascript:void(0);" onclick="return fontSizer('larger');" title="Bigger Size" class="large" id="largeFont">&nbsp;&nbsp;A+</a>
+                    </li>
+        </li>
+        <li class="theme-buttons" id="theme-style">
+                         <!-- <a href="javascript:void(0);" class="styleswitch theme4" onclick="return changeColor('1');" rel="styles">T</a> -->
+                         <a tabindex="8" href="#" class="styleswitch theme4" rel="styles">T</a>
+                         <a tabindex="9" href="javascript:void(0);" class="styleswitch theme1" onclick="return changeColor('2');" rel="styles1">T</a>
+                         <a tabindex="10" href="javascript:void(0);" class="styleswitch theme2" onclick="return changeColor('3');" rel="styles2">T</a>
+                         <a tabindex="11" href="javascript:void(0);" class="styleswitch theme3" onclick="return changeColor('4');" rel="styles3">T</a>
+        </li>
+        <li><a href="./ori/"><strong>ଓଡ଼ିଆ</strong></a></li>
+    </ul></div>
+</div>
+
+<!-- =============================     Nav Bar Section        ==============================  -->
+
+  
+    <section class="obb-cm-bar" id="obb_cm_header_middle" aria-label="Government branding">
+      <div class="obb-cm-bar__container container-fluid pt-0 pb-0">
+        <div class="row obb-cm-bar__row">
+          <div class="col-12 col-sm-8 col-md-9 obb-cm-bar__org-col">
+            <div class="obb-cm-bar__widget">
+              <a tabindex="13" class="obb-cm-bar__link" href="index.html">
+                <img class="obb-cm-bar__org-logo" src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board" />
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-sm-4 col-md-3 obb-cm-bar__cm-col">
+            <div class="obb-cm-bar__widget">
+              <div class="obb-cm-bar__cm-wrap">
+                <a tabindex="14" class="obb-cm-bar__link obb-cm-bar__link--cm" href="index.html">
+                  <img class="obb-cm-bar__cm-logo" src="assets/cm.png" alt="Hon'ble Chief Minister of Odisha" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        <a id="mainContent"></a>
+
+    </section>
+
+
+<header class="site-header m-0 p-0">
+  <nav>
+    <div class="nav-container">
+      <!-- <div class="logo">
+        <a href="index.html">
+          <img src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board">
+        </a>
+      </div> -->
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+
+
+      <ul class="nav-links">
+        <li class="menu-item active">
+          <a href="index.html">Home</a>
+        </li>
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">About<i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+             <a href="about.html">Biodiversity Of Odisha</a>
+              <!-- <a href="chairman.html">From the Chairperson</a> -->
+            <a href="organogram.html">Organogram</a>
+            <!-- <a href="board-member.html">Board Members</a> -->
+            <a href="staff-details.html">Officials and Staffs</a>
+          </div>
+        </li>
+         <li class="menu-item has-dropdown">
+          <a href="bmc.html">BMC </a>
+        </li>
+        <li class="menu-item">
+          <a href="pbr.html">PBR</a>
+        </li>
+        <li class="menu-item">
+          <a href="bhs.html">BHS</a>
+        </li>
+         <li class="menu-item">
+          <a href="abs-guidelines.html">ABS</a>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Research & Inventory <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+           <a href="ongoing-research.html">Ongoing Research Projects</a>
+            <a href="inventory-completed.html">Completed Research Projects</a>
+            <a href="baf.html">BAF</a>
+            <a href="brc.html">BRC</a>
+          </div>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Activities <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+            <a href="awareness-programmes.html">Awareness Programme</a>
+            <a href="capacity-building.html">Capacity Building</a>
+            <a href="training-workshop.html">Training Workshop</a>
+            <a href="idb.html">IDB</a>
+          </div>
+        </li>
+        <li class="menu-item">
+          <a href="publications-reports.html">Publications</a>
+        </li>
+           <li class="menu-item">
+          <a href="advertisement.html">Advertisements</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- End of Navigation Bar Section  -->
+
+<main id="mainContent" class="angul-main">
+  <div id="angul-main" class="angul-card">
+    <div id="angul-header" class="angul-header">
+      <h1 class="angul-title">People's Biodiversity Register (PBR)</h1>
+      <div class="angul-divider" aria-hidden="true"></div>
+    </div>
+
+    <section class="angul-table-section" aria-label="BMC PBR status table">
+      <div class="table-responsive angul-table-wrapper">
+        <table class="table angul-table mb-0" border="0">
+          <thead>
+            <tr>
+              <th>District</th>
+              <th>Block</th>
+              <th>Biodiversity Management <br>
+                Committee (BMC)</th>
+              <th>People's Biodiversity Register <br>
+                (PBR) (Base level dynamic)</th>
+              <th>People's Biodiversity Register <br>
+                (PBR) Enriched/Updated</th>
+              <th>View PBR</th>
+            </tr>
+          </thead>
+          <tbody id="pbrTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="container-fluid d-flex justify-content-center">
+      <div class="container row g-4 justify-content-between" >
+        
+        <!-- About Section -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <div class="footer-logo-section">
+              <img src="./assets/footer-logo.png" alt="Odisha Biodiversity Board" class="footer-logo">
+              <h3 class="footer-brand-name">Odisha Biodiversity Board</h3>
+            </div>
+            <p class="footer-description">
+              Odisha Biodiversity Board is a statutory body established in 2009 under the Biological Diversity Act 2002, 
+              controlled by the Forest, Environment & Climate Change Department, Government of Odisha. The primary objective 
+              is to implement provisions for biodiversity conservation and sustainable use.
+            </p>
+            <a href="about.html" class="read-more-link">> Read more</a>
+            <div class="social-media">
+              <a href="#" class="social-icon facebook" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon twitter" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon skype" aria-label="Skype">
+                <i class="fab fa-skype"></i>
+              </a>
+              <a href="#" class="social-icon youtube" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Important Links -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">QUICK LINKS</h4>
+            <ul class="footer-links">
+              <li><a href="https://forest.odisha.gov.in/">Forest, Environment and Climate Change Department, Govt. of Odisha</a></li>
+              <li><a href="https://www.cesorissa.org/">Centre for Environmental Studies</a></li>
+              <li><a href="http://envfor.nic.in/">Ministry of Environment, Forest & Climate Change, New Delhi</a></li>
+              <li><a href="http://www.nbaindia.org/">National Biodiversity Authority</a></li>
+              <li><a href="https://zsi.gov.in/App/index.aspx">Zoological Survey of India</a></li>
+               <li><a href="https://bsi.gov.in/">Botanical Survey of India</a></li>
+               <li><a href="https://www.cbd.int/">Convention on Biological Diversity</a></li>
+               <li><a href="https://www.unep.org/">United Nation's Environment Programme</a></li>
+               <li><a href="https://odishaforest.in/en/">Odisha State Forest Department</a></li>
+            </ul>
+          </div>
+        </div>
+
+       
+        <!-- Location Map -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">LOCATION MAP</h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14968.199366134748!2d85.803286!3d20.298204!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190902c0c9d60b%3A0x56c6d58425eade76!2sOdisha%20biodiversity%20board!5e0!3m2!1sen!2sin!4v1779078522878!5m2!1sen!2sin" 
+                width="100%"
+                height=""
+                style="border:0; border-radius: 8px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom Bar -->
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-content">
+      <p class="copyright">Copyright © 2026 Odisha Biodiversity. All Rights Reserved.</p>
+      <div class="footer-counter">Visiter Count: 30331</div>
+      <p class="developer">Design & Developed by : Hopetech 4 Solutions <i class="fas fa-arrow-up"></i></p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+  <script>
+    // Handle responsive adjustments
+    function handleResponsive() {
+      const outer = document.querySelector('main.angul-main');
+      const inner = document.querySelector('#angul-main');
+      if (!outer || !inner) return;
+
+      if (window.innerWidth <= 576) {
+        outer.style.padding = '2rem 0.75rem 1rem';
+        inner.style.padding = '1.3rem';
+
+        const cells = document.querySelectorAll('td, th');
+        cells.forEach(cell => {
+          cell.style.padding = '12px';
+          cell.style.fontSize = '0.86rem';
+        });
+      } else {
+        outer.style.padding = '3.5rem 1rem 1rem';
+        inner.style.padding = '2rem';
+
+        const cells = document.querySelectorAll('td, th');
+        cells.forEach(cell => {
+          cell.style.padding = '14px';
+          cell.style.fontSize = '0.94rem';
+        });
+      }
+    }
+
+    const rawData = `
+Angul	Angul	Aangarbandha	Yes	−	
+Angul	Angul	Antulia	Yes	Completed	Odia/English
+Angul	Angul	Badakantakul	Yes	−	
+Angul	Angul	Badakera	Yes	Completed	Odia/English
+Angul	Angul	Balanga	Yes	Completed	Odia/English
+Angul	Angul	Balasingha	Yes	−	
+Angul	Angul	Baluakata	Yes	−	
+Angul	Angul	Bantala	Yes	−	
+Angul	Angul	Bargaunia	Yes	−	
+Angul	Angul	Basala	Yes	Completed	Odia/English
+Angul	Angul	Bedasasan	Yes	−	
+Angul	Angul	Chheliapada	Yes	−	
+Angul	Angul	Dhokuta	Yes	−	
+Angul	Angul	Gadatarash	Yes	−	
+Angul	Angul	Inkarabandha	Yes	−	
+Angul	Angul	Jagannathpur	Yes	Completed	Odia/English
+Angul	Angul	KangulaBentapur	Yes	−	
+Angul	Angul	Khalari	Yes	−	
+Angul	Angul	Khinda	Yes	−	
+Angul	Angul	Kothabhuin	Yes	Completed	Odia/English
+Angul	Angul	Kumurisingha	Yes	Completed	Odia/English
+Angul	Angul	Manikjodi	Yes	Completed	Odia/English
+Angul	Angul	Matiasahi	Yes	Completed	Odia/English
+Angul	Angul	Nandapur	Yes	−	
+Angul	Angul	Nuamouza	Yes	−	
+Angul	Angul	Pokatunga	Yes	−	
+Angul	Angul	Purunakote	Yes	Completed	Odia/English
+Angul	Angul	Rantalei	Yes	Completed	Odia/English
+Angul	Angul	Sankhapur	Yes	−	
+Angul	Angul	Saradhapur	Yes	−	
+Angul	Angul	Susuda	Yes	−	
+Angul	Angul	Tainsi	Yes	Completed	Odia/English
+Angul	Angul	Talagarh	Yes	−	
+Angul	Angul	Tikarpada	Yes	−	
+Angul	Banarpal	Badahinsar	Yes	−	
+Angul	Banarpal	Badakerjanga	Yes	−	
+Angul	Banarpal	Balaramprasad	Yes	−	
+Angul	Banarpal	Banarpal	Yes	−	
+Angul	Banarpal	Bauligada	Yes	−	
+Angul	Banarpal	Benagadia	Yes	−	
+Angul	Banarpal	Bhogabareni	Yes	−	
+Angul	Banarpal	Bonda	Yes	−	
+Angul	Banarpal	Budhapanka	Yes	−	
+Angul	Banarpal	Fulapada	Yes	−	
+Angul	Banarpal	Garhasantri	Yes	−	
+Angul	Banarpal	Giranga	Yes	−	
+Angul	Banarpal	Gotamara	Yes	−	
+Angul	Banarpal	Jamunali	Yes	−	
+Angul	Banarpal	Jarada	Yes	−	
+Angul	Banarpal	Jarasingha	Yes	−	
+Angul	Banarpal	Kandasar	Yes	−	
+Angul	Banarpal	Kanjara	Yes	−	
+Angul	Banarpal	Karadagadia	Yes	−	
+Angul	Banarpal	Kukudanga	Yes	−	
+Angul	Banarpal	Kulad	Yes	−	
+Angul	Banarpal	Kumanda	Yes	−	
+Angul	Banarpal	Kurudol	Yes	−	
+Angul	Banarpal	Mahidharpur	Yes	−	
+Angul	Banarpal	Nunahata	Yes	−	
+Angul	Banarpal	Ranigoda Jungle	Yes	−	
+Angul	Banarpal	Sakosingha	Yes	−	
+Angul	Banarpal	Sankarjanga	Yes	−	
+Angul	Banarpal	Santarapur (Kha)	Yes	−	
+Angul	Banarpal	Santrapur	Yes	−	
+Angul	Banarpal	Talamulasasan	Yes	−	
+Angul	Banarpal	Talmul	Yes	−	
+Angul	Banarpal	Tubey	Yes	Completed	Odia/English
+Angul	Banarpal	Tulasipal	Yes	−	
+Angul	Banarpal	Turanga	Yes	−	
+Angul	Chhendipada	Ogi	Yes	−	
+Angul	Chhendipada	Kanaloi	Yes	Completed	Odia/English
+Angul	Chhendipada	Katada	Yes	−	
+Angul	Chhendipada	Kankarei	Yes	−	
+Angul	Chhendipada	Kampasala	Yes	−	
+Angul	Chhendipada	Kukurpeta	Yes	−	
+Angul	Chhendipada	Kusakila	Yes	−	
+Angul	Chhendipada	Korada	Yes	−	
+Angul	Chhendipada	Kosala	Yes	−	
+Angul	Chhendipada	Changudia	Yes	−	
+Angul	Chhendipada	Chhendipada	Yes	−	
+Angul	Chhendipada	Jarapada	Yes	−	
+Angul	Chhendipada	JerangaDehuriSahi	Yes	−	
+Angul	Chhendipada	Tangiri	Yes	−	
+Angul	Chhendipada	Tukuda	Yes	−	
+Angul	Chhendipada	TentuloiKodasahi	Yes	−	
+Angul	Chhendipada	Durgapur	Yes	−	
+Angul	Chhendipada	Natada	Yes	−	
+Angul	Chhendipada	Nisa	Yes	−	
+Angul	Chhendipada	Nuagaon	Yes	−	
+Angul	Chhendipada	Paranga	Yes	−	
+Angul	Chhendipada	Para	Yes	−	
+Angul	Chhendipada	Patakamunda	Yes	−	
+Angul	Chhendipada	Patrapada	Yes	−	
+Angul	Chhendipada	Barapada	Yes	−	
+Angul	Chhendipada	Barasahi	Yes	−	
+Angul	Chhendipada	Basantapur	Yes	−	
+Angul	Chhendipada	Bagedia	Yes	−	
+Angul	Chhendipada	Bahalsahi	Yes	−	
+Angul	Chhendipada	Balipata	Yes	−	
+Angul	Chhendipada	Brahmanbil	Yes	−	
+Angul	Chhendipada	Machhakuta	Yes	−	
+Angul	Chhendipada	Raijharan	Yes	−	
+Angul	Chhendipada	Similipal	Yes	Completed	Odia/English
+Angul	Kishorenagar	Ambapal	Yes	−	
+Angul	Kishorenagar	Angapada	Yes	−	
+Angul	Kishorenagar	Bamur	Yes	−	
+Angul	Kishorenagar	Bileinali	Yes	−	
+Angul	Kishorenagar	Dhadarpal	Yes	−	
+Angul	Kishorenagar	Dhaurapali	Yes	−	
+Angul	Kishorenagar	Ganboinda	Yes	−	
+Angul	Kishorenagar	Handapa	Yes	−	
+Angul	Kishorenagar	Himitira	Yes	−	
+Angul	Kishorenagar	Jairat	Yes	−	
+Angul	Kishorenagar	Jamunali	Yes	−	
+Angul	Kishorenagar	Jharaberani	Yes	−	
+Angul	Kishorenagar	Kadalimunda	Yes	−	
+Angul	Kishorenagar	Kanteikulia	Yes	−	
+Angul	Kishorenagar	Katranga	Yes	−	
+Angul	Kishorenagar	Luhamunda	Yes	−	
+Angul	Kishorenagar	Nakchi	Yes	−	
+Angul	Kishorenagar	Nunukapasi	Yes	−	
+Angul	Kishorenagar	Oskapali	Yes	−	
+Angul	Kishorenagar	Raniakata	Yes	−	
+Angul	Kishorenagar	Sanjamura	Yes	−	
+Angul	Kishorenagar	Thelkonali	Yes	−	
+Angul	Kishorenagar	Urukula	Yes	−	
+Angul	Athmallik	Aida	Yes	−	
+Angul	Athmallik	Ambasarmunda	Yes	−	
+Angul	Athmallik	Basudevpur	Yes	−	
+Angul	Athmallik	Jamudoli	Yes	−	
+Angul	Athmallik	Kampala	Yes	−	
+Angul	Athmallik	Kandhapada	Yes	−	
+Angul	Athmallik	Kantapada	Yes	−	
+Angul	Athmallik	Kiakata	Yes	−	
+Angul	Athmallik	Krutibaspur	Yes	−	
+Angul	Athmallik	Kudagaon	Yes	−	
+Angul	Athmallik	Kurumtap	Yes	−	
+Angul	Athmallik	Luhasingha	Yes	−	
+Angul	Athmallik	Lunahandi	Yes	−	
+Angul	Athmallik	Madhapur	Yes	−	
+Angul	Athmallik	Maimura	Yes	Completed	Odia/English
+Angul	Athmallik	Nagaon	Yes	−	
+Angul	Athmallik	Paikasahi	Yes	−	
+Angul	Athmallik	Pedipathar	Yes	−	
+Angul	Athmallik	Purunamanitri	Yes	−	
+Angul	Athmallik	Sanahula	Yes	−	
+Angul	Athmallik	Sapaghara	Yes	Completed	Odia/English
+Angul	Athmallik	Tapadhol	Yes	−	
+Angul	Athmallik	Thakurgarh	Yes	−	
+Angul	Athmallik	Tusar	Yes	−	
+Angul	Pallahara	Allori	Yes	−	
+Angul	Pallahara	Badasada	Yes	−	
+Angul	Pallahara	Balipasi	Yes	−	
+Angul	Pallahara	Bandhabhuin	Yes	−	
+Angul	Pallahara	Baradiha	Yes	−	
+Angul	Pallahara	Batisuan	Yes	−	
+Angul	Pallahara	Chasagurujanga	Yes	−	
+Angul	Pallahara	Dimiria	Yes	−	
+Angul	Pallahara	Injidi	Yes	−	
+Angul	Pallahara	Iswarnagar	Yes	−	
+Angul	Pallahara	Jharbeda	Yes	−	
+Angul	Pallahara	Karadapal	Yes	−	
+Angul	Pallahara	Khamar	Yes	−	
+Angul	Pallahara	Khemala	Yes	−	
+Angul	Pallahara	Kunjam	Yes	−	
+Angul	Pallahara	Munduribeda	Yes	−	
+Angul	Pallahara	Nagira(Nagtra)	Yes	−	
+Angul	Pallahara	Nampasi(Kamapasi)	Yes	−	
+Angul	Pallahara	Nijigarh	Yes	−	
+Angul	Pallahara	Pabitrapur	Yes	−	
+Angul	Pallahara	Parachhat	Yes	−	
+Angul	Pallahara	Pechamundi	Yes	−	
+Angul	Pallahara	Rajadanga	Yes	−	
+Angul	Pallahara	Rohila	Yes	−	
+Angul	Pallahara	Saida	Yes	−	
+Angul	Pallahara	Sankhamur	Yes	−	
+Angul	Pallahara	Seegarh	Yes	−	
+Angul	Talcher	Badajorada	Yes	−	
+Angul	Talcher	Bantol	Yes	−	
+Angul	Talcher	Brajanathpur	Yes	−	
+Angul	Talcher	Danara	Yes	−	
+Angul	Talcher	Dera	Yes	−	
+Angul	Talcher	Dharampur	Yes	−	
+Angul	Talcher	Ghantapada	Yes	−	
+Angul	Talcher	Gobara	Yes	−	
+Angul	Talcher	Gopalprasad	Yes	−	
+Angul	Talcher	Gurujanga	Yes	−	
+Angul	Talcher	Gurujanguli	Yes	−	
+Angul	Talcher	Hensamul	Yes	−	
+Angul	Talcher	Jagannathpur	Yes	−	
+Angul	Talcher	Kalamachhuin	Yes	−	
+Angul	Talcher	Kandhal	Yes	−	
+Angul	Talcher	Kankili	Yes	−	
+Angul	Talcher	Karnapur	Yes	−	
+Angul	Talcher	Kumunda	Yes	−	
+Angul	Talcher	Padmabatipur	Yes	−	
+Angul	Talcher	Santhapada	Yes	−	
+Angul	Talcher	Tentulei	Yes	−	
+Angul	Kaniha	Arkil	Yes	−	
+Angul	Kaniha	Badagunduri	Yes	−	
+Angul	Kaniha	Badatribida	Yes	−	
+Angul	Kaniha	Bajrakote	Yes	−	
+Angul	Kaniha	Balipasi	Yes	−	
+Angul	Kaniha	Bijigol	Yes	−	
+Angul	Kaniha	Biru	Yes	−	
+Angul	Kaniha	Burukuna	Yes	−	
+Angul	Kaniha	Dalaka	Yes	−	
+Angul	Kaniha	Deranga	Yes	−	
+Angul	Kaniha	Gadasila	Yes	−	
+Angul	Kaniha	Gandamala	Yes	−	
+Angul	Kaniha	Hanumanpur	Yes	−	
+Angul	Kaniha	Hariharpur	Yes	−	
+Angul	Kaniha	Jarada	Yes	−	
+Angul	Kaniha	Kakudia	Yes	−	
+Angul	Kaniha	Kamarei	Yes	−	
+Angul	Kaniha	Kaniha	Yes	−	
+Angul	Kaniha	Karnapal	Yes	−	
+Angul	Kaniha	Kulei	Yes	−	
+Angul	Kaniha	Kuluma	Yes	−	
+Angul	Kaniha	Parabil	Yes	−	
+Angul	Kaniha	Rengali	Yes	−	
+Angul	Kaniha	Samal	Yes	−	
+Angul	Kaniha	Sanatribida	Yes	−	
+Angul	Kaniha	Susuba	Yes	−	
+Angul	Kaniha	Talapada	Yes	−	
+`;
+
+    const tableBody = document.getElementById("pbrTableBody");
+
+    function cleanValue(value) {
+      return String(value || "").trim();
+    }
+
+    function normalizeStatus(status) {
+      const value = cleanValue(status);
+      return value === "Completed" ? "Completed" : "";
+    }
+
+    function createStatusBadge(status) {
+      const normalizedStatus = normalizeStatus(status);
+      const badgeClass = normalizedStatus === "Completed" ? "bg-success" : "bg-danger";
+      const badgeStyles = "font-size: 0.75rem; padding: 0.45rem 0.7rem; transition: transform 0.25s ease, box-shadow 0.25s ease;";
+
+      return `<span class="badge rounded-pill ${badgeClass}" style="${badgeStyles}">${normalizedStatus}</span>`;
+    }
+
+    function createPdfPath(bmcName, viewValue) {
+      const view = cleanValue(viewValue);
+
+      if (!view || view === "-" || view === "−") {
+        return "";
+      }
+
+      return "./assets/pdf/Badakera_PBR.pdf";
+    }
+
+    function createViewButton(pdf) {
+      const pdfLink = cleanValue(pdf);
+
+      if (!pdfLink || pdfLink === "−") {
+        return "-";
+      }
+
+      const buttonStyles = "background: white; border-color: #1e90ff; font-weight: 600; padding-inline: 16px; transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;";
+
+      return `
+        <a
+          href="${pdfLink}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm rounded-pill"
+          style="${buttonStyles}"
+          title="Open PDF"
+        >
+          View
+        </a>
+      `;
+    }
+
+    const rows = rawData
+      .trim()
+      .split("\n")
+      .map((line) => line.split("\t").map(cleanValue))
+      .filter((row) => row.length >= 5);
+
+    tableBody.innerHTML = rows
+      .map(([district, block, bmcName, pbrBase, pbrStatus, viewPbr]) => {
+        const pdf = createPdfPath(bmcName, viewPbr);
+
+        return `
+          <tr style="background: #f5f7fa; transition: background-color 0.25s ease;">
+            <td style="padding: 14px; color: #243447; border-color: #e3eaf2; vertical-align: middle; font-size: 0.94rem;">${district}</td>
+            <td style="padding: 14px; color: #243447; border-color: #e3eaf2; vertical-align: middle; font-size: 0.94rem;">${block}</td>
+            <td style="padding: 14px; color: #243447; border-color: #e3eaf2; vertical-align: middle; font-size: 0.94rem;">${bmcName}</td>
+            <td style="padding: 14px; color: #243447; border-color: #e3eaf2; vertical-align: middle; font-size: 0.94rem;">${pbrBase}</td>
+            <td style="padding: 14px; color: #243447; border-color: #e3eaf2; vertical-align: middle; font-size: 0.94rem;">${createStatusBadge(pbrStatus)}</td>
+            <td style="padding: 14px; color: white; border-color: #e3eaf2; vertical-align: middle; font-size: 0.94rem;">${createViewButton(pdf)}</td>
+          </tr>
+        `;
+      })
+      .join("");
+
+    // Add alternating row colors with even rows having white background
+    const rows_elements = tableBody.querySelectorAll('tr');
+    rows_elements.forEach((row, index) => {
+      if ((index + 1) % 2 === 0) {
+        row.style.background = '#ffffff';
+      }
+      
+      // Add hover effects
+      row.addEventListener('mouseenter', () => {
+        row.style.background = '#eaf6ff';
+      });
+      row.addEventListener('mouseleave', () => {
+        if ((index + 1) % 2 === 0) {
+          row.style.background = '#ffffff';
+        } else {
+          row.style.background = '#f5f7fa';
+        }
+      });
+    });
+
+    // Add hover effects to badges and buttons
+    setTimeout(() => {
+      const badges = document.querySelectorAll('.badge');
+      badges.forEach(badge => {
+        badge.addEventListener('mouseenter', () => {
+          badge.style.transform = 'translateY(-1px)';
+          badge.style.boxShadow = '0 5px 12px rgba(0, 0, 0, 0.12)';
+        });
+        badge.addEventListener('mouseleave', () => {
+          badge.style.transform = 'translateY(0)';
+          badge.style.boxShadow = 'none';
+        });
+      });
+
+      const buttons = document.querySelectorAll('.btn-sm');
+      buttons.forEach(button => {
+        button.addEventListener('mouseenter', () => {
+          button.style.background = '#0077e6';
+          button.style.borderColor = '#0077e6';
+          button.style.transform = 'translateY(-1px)';
+          button.style.boxShadow = '0 8px 18px rgba(30, 144, 255, 0.28)';
+        });
+        button.addEventListener('mouseleave', () => {
+          button.style.background = '#1e90ff';
+          button.style.borderColor = '#1e90ff';
+          button.style.transform = 'translateY(0)';
+          button.style.boxShadow = 'none';
+        });
+      });
+    }, 0);
+
+    // Handle responsive on page load and resize
+    handleResponsive();
+    window.addEventListener('resize', handleResponsive);
+  </script>
+
+</html>

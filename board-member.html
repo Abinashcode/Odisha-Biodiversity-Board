@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Members - Odisha Biodiversity Board</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbijc+IYdlYdEErWNu69bVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cm.css" />
+    <link rel="stylesheet" href="page-breadcrumb.css" />
+    <style>
+      .board-members-table tbody tr.chairman-row,
+      .board-members-table tbody tr.chairman-row td {
+        /* background-color: #fff4b393 !important; */
+        color: inherit !important;
+      }
+      .board-members-table tbody tr.chairman-row:hover,
+      .board-members-table tbody tr.chairman-row:hover td {
+        background-color: #fff4b387 !important;
+      }
+
+      .board-members-table tbody tr.member-secretary,
+      .board-members-table tbody tr.member-secretary td {
+        /* background-color: #d7b8e441 !important; */
+        color: #ffffff !important;
+      }
+      .board-members-table tbody tr.member-secretary:hover,
+      .board-members-table tbody tr.member-secretary:hover td {
+        background-color: #a078b03e !important;
+        color: #000000 !important;
+      }
+
+      .board-members-table tbody tr:not(.chairman-row):not(.member-secretary):hover {
+        background-color: #e7f4ff55;
+        color: rgb(0, 0, 0);
+      }
+      .board-members-table tbody tr:not(.chairman-row):not(.member-secretary):hover td {
+        background-color: transparent;
+        color: rgb(0, 0, 0);
+      }
+      .teable-box{
+        max-width: 1300px !important;
+      }
+    </style>
+</head>
+<body class="board-member-page-body">
+<div class="top-accessibility-bar" style="min-height: 35px;">
+  <div style="color: rgb(255, 255, 255); padding-left: 20px; flex: 0 0 auto; white-space: nowrap; font-size: clamp(11px, 2vw, 14px);"> Monday, 18 May, 2026</div>
+  <div style="flex: 1; min-width: 0;" > <ul class="accessibility-menu">
+
+        <li><a href="#mainContent">   Skip to main content <i class="fa fa-angle-double-right"></i>      <i class=></i></a></li>
+
+        <li><a href="screen-reader.html"><i class="fa fa-volume-up"></i> Screen reader Access</a></li>
+
+        <li class="font-buttons">
+                        <a tabindex="5" href="javascript:void(0);" onclick="return fontSizer('small');" title="Smaller Size" class="small" id="smallFont">&nbsp;&nbsp;A-</a>
+                        <a tabindex="6" href="javascript:void(0);" onclick="return fontSizer('default');" title="Medium Size" id="mediumFont">&nbsp;&nbsp;A</a>
+                        <a tabindex="7" href="javascript:void(0);" onclick="return fontSizer('larger');" title="Bigger Size" class="large" id="largeFont">&nbsp;&nbsp;A+</a>
+                    </li>
+        </li>
+        <li class="theme-buttons" id="theme-style">
+                         <!-- <a href="javascript:void(0);" class="styleswitch theme4" onclick="return changeColor('1');" rel="styles">T</a> -->
+                         <a tabindex="8" href="#" class="styleswitch theme4" rel="styles">T</a>
+                         <a tabindex="9" href="javascript:void(0);" class="styleswitch theme1" onclick="return changeColor('2');" rel="styles1">T</a>
+                         <a tabindex="10" href="javascript:void(0);" class="styleswitch theme2" onclick="return changeColor('3');" rel="styles2">T</a>
+                         <a tabindex="11" href="javascript:void(0);" class="styleswitch theme3" onclick="return changeColor('4');" rel="styles3">T</a>
+        </li>
+        <li><a href="./ori/"><strong>ଓଡ଼ିଆ</strong></a></li>
+    </ul></div>
+</div>
+
+<!-- =============================     Nav Bar Section        ==============================  -->
+
+  
+    <section class="obb-cm-bar" id="obb_cm_header_middle" aria-label="Government branding">
+      <div class="obb-cm-bar__container container-fluid pt-0 pb-0">
+        <div class="row obb-cm-bar__row">
+          <div class="col-12 col-sm-8 col-md-9 obb-cm-bar__org-col">
+            <div class="obb-cm-bar__widget">
+              <a tabindex="13" class="obb-cm-bar__link" href="index.html">
+                <img class="obb-cm-bar__org-logo" src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board" />
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-sm-4 col-md-3 obb-cm-bar__cm-col">
+            <div class="obb-cm-bar__widget">
+              <div class="obb-cm-bar__cm-wrap">
+                <a tabindex="14" class="obb-cm-bar__link obb-cm-bar__link--cm" href="index.html">
+                  <img class="obb-cm-bar__cm-logo" src="assets/cm.png" alt="Hon'ble Chief Minister of Odisha" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        <a id="mainContent"></a>
+
+    </section>
+
+
+<header class="site-header m-0 p-0">
+  <nav>
+    <div class="nav-container">
+      <!-- <div class="logo">
+        <a href="index.html">
+          <img src="./assets/logo-white1-png.png" alt="Odisha Biodiversity Board">
+        </a>
+      </div> -->
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+
+
+      <ul class="nav-links">
+        <li class="menu-item active">
+          <a href="index.html">Home</a>
+        </li>
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">About<i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+             <a href="about.html">Biodiversity Of Odisha</a>
+              <!-- <a href="chairman.html">From the Chairperson</a> -->
+            <a href="organogram.html">Organogram</a>
+            <!-- <a href="board-member.html">Board Members</a> -->
+            <a href="staff-details.html">Officials and Staffs</a>
+          </div>
+        </li>
+         <li class="menu-item has-dropdown">
+          <a href="bmc.html">BMC </a>
+        </li>
+        <li class="menu-item">
+          <a href="pbr.html">PBR</a>
+        </li>
+        <li class="menu-item">
+          <a href="bhs.html">BHS</a>
+        </li>
+         <li class="menu-item">
+          <a href="abs-guidelines.html">ABS</a>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Research & Inventory <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+           <a href="ongoing-research.html">Ongoing Research Projects</a>
+            <a href="inventory-completed.html">Completed Research Projects</a>
+            <a href="baf.html">BAF</a>
+            <a href="brc.html">BRC</a>
+          </div>
+        </li>
+
+        <li class="menu-item has-dropdown">
+          <a href="javascript:void(0);">Activities <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu">
+            <a href="awareness-programmes.html">Awareness Programme</a>
+            <a href="capacity-building.html">Capacity Building</a>
+            <a href="training-workshop.html">Training Workshop</a>
+            <a href="idb.html">IDB</a>
+          </div>
+        </li>
+        <li class="menu-item">
+          <a href="publications-reports.html">Publications</a>
+        </li>
+           <li class="menu-item">
+          <a href="advertisement.html">Advertisements</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- End of Navigation Bar Section  -->
+<!-- End of Navigation Bar Section  -->
+
+<main class="board-member-page page-breadcrumb-main" id="mainContent">
+<div class="page-breadcrumb-wrap">
+    <section class="page-hero site-page-hero mb-4" aria-labelledby="page-hero-board-members">
+      <div class="page-hero-content p-4 p-md-5">
+        <div class="site-page-hero-wheel-clip" aria-hidden="true">
+          <div class="site-page-hero-wheel">
+            <img src="./wheel.png" alt="" width="560" height="560" decoding="async" />
+          </div>
+        </div>
+        <nav class="site-page-breadcrumb" aria-label="breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li aria-current="page">Board Members</li>
+          </ol>
+        </nav>
+        <span class="badge-custom">Odisha Biodiversity Board</span>
+        <h1 id="page-hero-board-members" class="h3 fw-bold mb-2">Board Members</h1>
+        <!-- <p class="mb-0 text-white-50">Governing body members of the Odisha Biodiversity Board under the Biological Diversity Act, 2002.</p> -->
+      </div>
+    </section>
+</div>
+
+
+<!-- Table Content Section -->
+
+  <div class="container teable-box">
+  <!-- <h1 class="board-member-main-title">BOARD MEMBERS</h1> -->
+  <h1 class="bm-title">Board Members</h1>
+  <div class="board-member-heading-underline"></div>
+
+<table class="table table-bordered align-middle board-members-table">
+	<thead>
+		<tr>
+			<th class="text-center" >SL. NO.</th>
+			<th>NAME &amp; DESIGNATION</th>
+			<th class="text-center">ROLE</th>
+		</tr>
+	</thead>
+	<tbody>
+    <!-- ⭐ CHAIRMAN -->
+		<tr class="chairman-row">
+			<td class="text-center" style="border:1px solid #dee2e6;">1</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;"></div>
+			<div style="margin-top:4px;">The <b>Chairperson</b> Odisha Biodiversity Board </div>
+			</td>
+
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="
+                font-size:12px;
+                padding:4px 10px;
+                border-radius:6px;
+                background:#fff3cd41;
+                color:#856404;
+                border:1px solid #261c00;">Chairman </span>
+      </td>
+
+		</tr>
+
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">2</td>
+			<td style="border:1px solid #dee2e6;">
+			
+
+			<div style="margin-top:4px;"><b>Commissioner-Cum-Secretary</b>, Panchayati Raj & Drinking Water Department, Government of Odisha</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">3</td>
+			<td style="border:1px solid #dee2e6;">
+			
+
+			<div style="margin-top:4px;"><b>Principal Secretary </b>to Government, ST & SC Development, Minorities & Backward Classes Welfare Department, Government of Odisha</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">4</td>
+			<td style="border:1px solid #dee2e6;">
+			
+
+			<div style="margin-top:4px;"><b>Principal Chief Conservator</b> of Forests</b> & <b>Head of Forest Force</b>, Govt. of Odisha</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#002649;border:1px solid #cfe2ff;">Member</td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">5</td>
+			<td style="border:1px solid #dee2e6;">
+			
+
+			<div style="margin-top:4px;"><b>Principal Chief Conservator of Forests (Wildlife)</b> & <b>Chief Wildlife Warden</b>, Govt. of Odisha</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+
+    <!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">6</td>
+			<td style="border:1px solid #dee2e6;">
+			
+
+			<div style="margin-top:4px;"><b>Project Director</b>, Odisha Forestry Sector Development Project, Govt. of Odisha</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+
+    
+    <!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">7</td>
+			<td style="border:1px solid #dee2e6;">
+			
+
+			<div style="margin-top:4px;">Director, <b>Environment-Cum-Special Secretary</b> to Government, Forest, Environment & Climate Change Department, Government of Odisha</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">8</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;">Prof. Pradipta Kumar Mohapatra</div>
+
+			<div style="margin-top:4px; color:#555;">Former Professor, Ravenshaw University, Cuttack</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">9</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;">Prof. Hrusikesh Patro</div>
+
+			<div style="margin-top:4px; color:#555;">Former Dean, College of Agriculture, Odisha University of Agriculture and Technology, Bhubaneswar</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">10</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;">Prof. Susen Kumar Panda</div>
+
+			<div style="margin-top:4px; color:#555;"> Dean, College of Veterinary  Science and Animal Husbandry, OUAT</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">11</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;">Prof. Siba Prasad Parida</div>
+
+			<div style="margin-top:4px; color:#555;">Department of Zoology, School of Applied Sciences, Centurion University of Technology and Management, Bhubaneswar</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- MEMBER -->
+		<tr>
+			<td class="text-center" style="border:1px solid #dee2e6;">12</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;"></div>
+
+			<div style="margin-top:4px;"><b>The President</b> EVER GREEN FORUM. Raisar, Kendrapada</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#e7f1ff;color:#084298;border:1px solid #cfe2ff;">Member </span></td>
+		</tr>
+		<!-- 🔥 MEMBER SECRETARY MOVED TO LAST -->
+		<tr class="member-secretary">
+			<td class="text-center" style="border:1px solid #dee2e6;color: #000000 !important;">13</td>
+			<td style="border:1px solid #dee2e6;">
+			<div style="font-weight:700;"></div>
+
+			<div style="margin-top:4px; color:#000000;"><b>Member Convenor</b>, Odisha Biodiversity Board</div>
+			</td>
+			<td class="text-center" style="border:1px solid #dee2e6;"><span style="
+                font-size:12px;
+                padding:4px 10px;
+                border-radius:6px;
+                background:#ede7f6;
+                color:#7b1fa2;
+                border:1px solid #0c0221;">Member Convenor </span></td>
+		</tr>
+	</tbody>
+</table>
+
+</div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="container-fluid d-flex justify-content-center">
+      <div class="container row g-4 justify-content-between" >
+        
+        <!-- About Section -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <div class="footer-logo-section">
+              <img src="./assets/footer-logo.png" alt="Odisha Biodiversity Board" class="footer-logo">
+              <h3 class="footer-brand-name">Odisha Biodiversity Board</h3>
+            </div>
+            <p class="footer-description">
+              Odisha Biodiversity Board is a statutory body established in 2009 under the Biological Diversity Act 2002, 
+              controlled by the Forest, Environment & Climate Change Department, Government of Odisha. The primary objective 
+              is to implement provisions for biodiversity conservation and sustainable use.
+            </p>
+            <a href="about.html" class="read-more-link">> Read more</a>
+            <div class="social-media">
+              <a href="#" class="social-icon facebook" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon twitter" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon skype" aria-label="Skype">
+                <i class="fab fa-skype"></i>
+              </a>
+              <a href="#" class="social-icon youtube" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Important Links -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">QUICK LINKS</h4>
+            <ul class="footer-links">
+              <li><a href="https://forest.odisha.gov.in/">Forest, Environment and Climate Change Department, Govt. of Odisha</a></li>
+              <li><a href="https://www.cesorissa.org/">Centre for Environmental Studies</a></li>
+              <li><a href="http://envfor.nic.in/">Ministry of Environment, Forest & Climate Change, New Delhi</a></li>
+              <li><a href="http://www.nbaindia.org/">National Biodiversity Authority</a></li>
+              <li><a href="https://zsi.gov.in/App/index.aspx">Zoological Survey of India</a></li>
+               <li><a href="https://bsi.gov.in/">Botanical Survey of India</a></li>
+               <li><a href="https://www.cbd.int/">Convention on Biological Diversity</a></li>
+               <li><a href="https://www.unep.org/">United Nation's Environment Programme</a></li>
+               <li><a href="https://odishaforest.in/en/">Odisha State Forest Department</a></li>
+            </ul>
+          </div>
+        </div>
+
+       
+        <!-- Location Map -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="footer-widget">
+            <h4 class="footer-widget-title">LOCATION MAP</h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14968.199366134748!2d85.803286!3d20.298204!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190902c0c9d60b%3A0x56c6d58425eade76!2sOdisha%20biodiversity%20board!5e0!3m2!1sen!2sin!4v1779078522878!5m2!1sen!2sin" 
+                width="100%"
+                height=""
+                style="border:0; border-radius: 8px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom Bar -->
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-content">
+      <p class="copyright">Copyright © 2026 Odisha Biodiversity. All Rights Reserved.</p>
+      <div class="footer-counter">Visiter Count: 30331</div>
+      <p class="developer">Design & Developed by : Hopetech 4 Solutions <i class="fas fa-arrow-up"></i></p>
+    </div>
+  </div>
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+	  <script src=""></script>
+</body>
+</html>
